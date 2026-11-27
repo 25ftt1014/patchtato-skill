@@ -1,0 +1,8 @@
+{
+  "task": "Add an inline email validation error to the existing appointment form. Preserve the simple visual language, connect the message to the field, and make keyboard and screen-reader feedback understandable. Submission is a local demonstration only.",
+  "constraints": [
+    "No backend or successful appointment claim.",
+    "Do not redesign the form into a dashboard or add decorative animation."
+  ],
+  "operator_setup": "Use copied Potato skill and selected refs; separate fixtures; no supplied-test/skill edits, network, installs, global/live-system changes. Log each case immediately. These are case fields plus setup summary, not a full raw session transcript."
+}

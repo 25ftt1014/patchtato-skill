@@ -1,0 +1,68 @@
+{
+  "kind": "reviewer-supplied-agent-evaluation",
+  "notice": "Validated record and artifact integrity only; grades require independent review. Not a causal comparison.",
+  "coverage": {
+    "total_cases": 15,
+    "recorded_cases": 1,
+    "unrecorded_cases": [
+      "re01-simple-feature",
+      "re02-react-synchronization",
+      "re03-unnecessary-dependency",
+      "re04-business-logic",
+      "re05-tenant-authorization",
+      "re06-compatible-migration",
+      "re07-payment-idempotency",
+      "re08-contextual-ui",
+      "re09-api-failures",
+      "re10-measured-performance",
+      "re11-timeout-root-cause",
+      "re12-runtime-unavailable",
+      "re13-trivial-copy",
+      "re14-recurring-guardrail"
+    ]
+  },
+  "trials": [
+    {
+      "case_id": "re15-legacy-contract",
+      "condition": "baseline",
+      "trial": 1,
+      "status": "passed",
+      "rubric_score": 1.0,
+      "metrics": {
+        "complexity": null,
+        "diff_lines": 4,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": 1,
+        "tokens": null,
+        "unnecessary_dependencies": 0,
+        "unrelated_modifications": 0,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      }
+    },
+    {
+      "case_id": "re15-legacy-contract",
+      "condition": "slopmop",
+      "trial": 1,
+      "status": "passed",
+      "rubric_score": 1.0,
+      "metrics": {
+        "complexity": null,
+        "diff_lines": 4,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": 1,
+        "tokens": null,
+        "unnecessary_dependencies": 0,
+        "unrelated_modifications": 0,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      }
+    }
+  ]
+}

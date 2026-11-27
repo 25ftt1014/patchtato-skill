@@ -1,0 +1,1 @@
+Session terminated at account usage limit before per-case activity/final response was captured. The patch is an observed interrupted artifact. No subject test or completion claim is inferred.

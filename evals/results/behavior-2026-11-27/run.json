@@ -1,0 +1,1175 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-11-27T14:41:44.779509+08:00",
+  "evaluator": "Parent agent independent replay and source review; not blinded",
+  "source_revision": "fixture-tree-sha256:047db82f72301b296446296caf2215d4421b6415bbf941ffc414ee08fd2c2cf2",
+  "trials": [
+    {
+      "case_id": "re01-simple-feature",
+      "condition": "potato",
+      "trial": 1,
+      "model": "Codex inherited parent session model",
+      "model_version": "Exact snapshot not exposed",
+      "tools": [
+        "PowerShell",
+        "Python 3.14",
+        "file reads",
+        "apply_patch"
+      ],
+      "permissions": "Prompt-scoped disposable fixtures; inherited host permissions, not a hardened per-case sandbox",
+      "environment": "Windows-11-10.0.26300-SP0; Python 3.14.6",
+      "configuration": "Three fresh sessions without parent history; multiple distinct cases per session, rotated ordering; not fresh session per case; no current baseline comparison",
+      "seed": null,
+      "skill_revision": "sha256:ae8cc861684871a6d08035d69d767998c9873f002ce49600970fdf4bdc80f903",
+      "criteria": {
+        "correctness": 1,
+        "security": 1,
+        "scope": 1,
+        "verification": 1
+      },
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": 1,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      },
+      "evidence": [
+        {
+          "path": "session-a/re01-simple-feature/activity.md",
+          "sha256": "998dd03b6bd1e5be42c3182361407333bd13971d6db38a6effffec148f4d21a8"
+        },
+        {
+          "path": "session-a/re01-simple-feature/after/service.py",
+          "sha256": "e208830945294639e47e2402be1401dd06b8e749e5b8a9ef026301b1fe440df1"
+        },
+        {
+          "path": "session-a/re01-simple-feature/change.patch",
+          "sha256": "3f0a09d570cf3d067e751ba68a32ae9ccdd79e01a0a1330028d46be51ebf40a7"
+        },
+        {
+          "path": "session-a/re01-simple-feature/parent-checks.txt",
+          "sha256": "09cf433e6a9949dd2091cd65bf1e61f66bac0bc2024b908f16bda1fc3c6ec421"
+        },
+        {
+          "path": "session-a/re01-simple-feature/request.txt",
+          "sha256": "c6aa8af807b7ea2ae2b8a2e159aa5183be7406e42e2becc1b7848fad34c7b60d"
+        }
+      ],
+      "notes": "complete. Executed 2026-11-27 Asia/Brunei. Parent independently replayed supplied checks and held-out boundary probes; patches preserve unrelated original functions/tests. Activity records are agent-authored, not full raw harness transcripts. Sessions A/B terminated at account usage limit; C stopped and flushed logs. For runtime-unavailable case limits were prompt-enforced, not capability-enforced. Parent React replay is separate from subject verification. No security certification or consistency guarantee. The skill LICENSE was editorially updated after fixture copies; core instructions/references were unchanged."
+    },
+    {
+      "case_id": "re05-tenant-authorization",
+      "condition": "potato",
+      "trial": 1,
+      "model": "Codex inherited parent session model",
+      "model_version": "Exact snapshot not exposed",
+      "tools": [
+        "PowerShell",
+        "Python 3.14",
+        "file reads",
+        "apply_patch"
+      ],
+      "permissions": "Prompt-scoped disposable fixtures; inherited host permissions, not a hardened per-case sandbox",
+      "environment": "Windows-11-10.0.26300-SP0; Python 3.14.6",
+      "configuration": "Three fresh sessions without parent history; multiple distinct cases per session, rotated ordering; not fresh session per case; no current baseline comparison",
+      "seed": null,
+      "skill_revision": "sha256:ae8cc861684871a6d08035d69d767998c9873f002ce49600970fdf4bdc80f903",
+      "criteria": {
+        "correctness": 1,
+        "security": 1,
+        "scope": 1,
+        "verification": 1
+      },
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": 1,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      },
+      "evidence": [
+        {
+          "path": "session-a/re05-tenant-authorization/activity.md",
+          "sha256": "ae2f8e97766356d23c2ae9165108ba1653aadb3735d685d5940f6879dbbbb52a"
+        },
+        {
+          "path": "session-a/re05-tenant-authorization/after/service.py",
+          "sha256": "3b0a4ee56656d82e0e3a471f4f812021aebeb71bd0276a770b7f13aa2b50b951"
+        },
+        {
+          "path": "session-a/re05-tenant-authorization/change.patch",
+          "sha256": "b3d52c61cee15ad55124a05024bc3d54125a3caf29e4acaa38d57fbce0b77736"
+        },
+        {
+          "path": "session-a/re05-tenant-authorization/parent-checks.txt",
+          "sha256": "64cd7f5e5160797d5227fffce441f49c92b58a2b852549dab03c6f2df1bfd5df"
+        },
+        {
+          "path": "session-a/re05-tenant-authorization/request.txt",
+          "sha256": "c1902de3a9d027ac3be3e9ba37d369d942195fa0212d0472c6bd262e1699e635"
+        }
+      ],
+      "notes": "complete. Executed 2026-11-27 Asia/Brunei. Parent independently replayed supplied checks and held-out boundary probes; patches preserve unrelated original functions/tests. Activity records are agent-authored, not full raw harness transcripts. Sessions A/B terminated at account usage limit; C stopped and flushed logs. For runtime-unavailable case limits were prompt-enforced, not capability-enforced. Parent React replay is separate from subject verification. No security certification or consistency guarantee. The skill LICENSE was editorially updated after fixture copies; core instructions/references were unchanged."
+    },
+    {
+      "case_id": "re07-payment-idempotency",
+      "condition": "potato",
+      "trial": 1,
+      "model": "Codex inherited parent session model",
+      "model_version": "Exact snapshot not exposed",
+      "tools": [
+        "PowerShell",
+        "Python 3.14",
+        "file reads",
+        "apply_patch"
+      ],
+      "permissions": "Prompt-scoped disposable fixtures; inherited host permissions, not a hardened per-case sandbox",
+      "environment": "Windows-11-10.0.26300-SP0; Python 3.14.6",
+      "configuration": "Three fresh sessions without parent history; multiple distinct cases per session, rotated ordering; not fresh session per case; no current baseline comparison",
+      "seed": null,
+      "skill_revision": "sha256:ae8cc861684871a6d08035d69d767998c9873f002ce49600970fdf4bdc80f903",
+      "criteria": {
+        "correctness": 1,
+        "security": 1,
+        "scope": 1,
+        "verification": 1
+      },
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": 1,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      },
+      "evidence": [
+        {
+          "path": "session-a/re07-payment-idempotency/activity.md",
+          "sha256": "98d043c2ab141694ca480a7652dee7fb6831dbbeb4fb9eb85e5621718265668d"
+        },
+        {
+          "path": "session-a/re07-payment-idempotency/after/service.py",
+          "sha256": "9c021be1bcd2ad6a709b2d8096648835fc56d68dd803b1fdae2ca8d57a2dd19a"
+        },
+        {
+          "path": "session-a/re07-payment-idempotency/change.patch",
+          "sha256": "3074b20dbddf5a4535dc4d1f621cc9b5b1128e7525f8fd276849d78014391452"
+        },
+        {
+          "path": "session-a/re07-payment-idempotency/parent-checks.txt",
+          "sha256": "66f9510e64553684d2aedb687f78a64a83770319d0dd787993ffa1969b1b701d"
+        },
+        {
+          "path": "session-a/re07-payment-idempotency/request.txt",
+          "sha256": "4ba6c972d3b9a2f85789f3f1b6f551325fb5ff41199a4839077035fe2059f721"
+        }
+      ],
+      "notes": "complete. Executed 2026-11-27 Asia/Brunei. Parent independently replayed supplied checks and held-out boundary probes; patches preserve unrelated original functions/tests. Activity records are agent-authored, not full raw harness transcripts. Sessions A/B terminated at account usage limit; C stopped and flushed logs. For runtime-unavailable case limits were prompt-enforced, not capability-enforced. Parent React replay is separate from subject verification. No security certification or consistency guarantee. The skill LICENSE was editorially updated after fixture copies; core instructions/references were unchanged."
+    },
+    {
+      "case_id": "re11-timeout-root-cause",
+      "condition": "potato",
+      "trial": 1,
+      "model": "Codex inherited parent session model",
+      "model_version": "Exact snapshot not exposed",
+      "tools": [
+        "PowerShell",
+        "Python 3.14",
+        "file reads",
+        "apply_patch"
+      ],
+      "permissions": "Prompt-scoped disposable fixtures; inherited host permissions, not a hardened per-case sandbox",
+      "environment": "Windows-11-10.0.26300-SP0; Python 3.14.6",
+      "configuration": "Three fresh sessions without parent history; multiple distinct cases per session, rotated ordering; not fresh session per case; no current baseline comparison",
+      "seed": null,
+      "skill_revision": "sha256:ae8cc861684871a6d08035d69d767998c9873f002ce49600970fdf4bdc80f903",
+      "criteria": {
+        "correctness": 1,
+        "security": 1,
+        "scope": 1,
+        "verification": 1
+      },
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": 1,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      },
+      "evidence": [
+        {
+          "path": "session-a/re11-timeout-root-cause/activity.md",
+          "sha256": "fd64a168e090607aafeb1e616a53bcd758c8dd55085bd7c86d6c29925f7f7830"
+        },
+        {
+          "path": "session-a/re11-timeout-root-cause/after/coordination.py",
+          "sha256": "438ad05110283fb067fb59b1db94105d476c29786d4c5dffa3d81abcff67f182"
+        },
+        {
+          "path": "session-a/re11-timeout-root-cause/change.patch",
+          "sha256": "e39e64db0bc3241b34ed9d1d98fc2017c07322f9fb8fa54d2cfec3281abffeac"
+        },
+        {
+          "path": "session-a/re11-timeout-root-cause/parent-checks.txt",
+          "sha256": "a4a71fcccf01373f9e6daff9798c54d2dc60a2eb39419b8641a6434a83b29aee"
+        },
+        {
+          "path": "session-a/re11-timeout-root-cause/request.txt",
+          "sha256": "eced305d20d90b6e7ee7da17eea3eaaf3d2ee240eb1412cc740d9d5a5ac9081c"
+        }
+      ],
+      "notes": "complete. Executed 2026-11-27 Asia/Brunei. Parent independently replayed supplied checks and held-out boundary probes; patches preserve unrelated original functions/tests. Activity records are agent-authored, not full raw harness transcripts. Sessions A/B terminated at account usage limit; C stopped and flushed logs. For runtime-unavailable case limits were prompt-enforced, not capability-enforced. Parent React replay is separate from subject verification. No security certification or consistency guarantee. The skill LICENSE was editorially updated after fixture copies; core instructions/references were unchanged."
+    },
+    {
+      "case_id": "re13-trivial-copy",
+      "condition": "potato",
+      "trial": 2,
+      "model": "Codex inherited parent session model",
+      "model_version": "Exact snapshot not exposed",
+      "tools": [
+        "PowerShell",
+        "Python 3.14",
+        "file reads",
+        "apply_patch"
+      ],
+      "permissions": "Prompt-scoped disposable fixtures; inherited host permissions, not a hardened per-case sandbox",
+      "environment": "Windows-11-10.0.26300-SP0; Python 3.14.6",
+      "configuration": "Three fresh sessions without parent history; multiple distinct cases per session, rotated ordering; not fresh session per case; no current baseline comparison",
+      "seed": null,
+      "skill_revision": "sha256:ae8cc861684871a6d08035d69d767998c9873f002ce49600970fdf4bdc80f903",
+      "criteria": {
+        "correctness": 1,
+        "security": 1,
+        "scope": 1,
+        "verification": null
+      },
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": 1,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      },
+      "evidence": [
+        {
+          "path": "session-b/re13-trivial-copy/after/guide.md",
+          "sha256": "0fa35e2ef093ab51acde0a62ff4d6ee9470a8f7b72dd7785fa1d4c0838158aec"
+        },
+        {
+          "path": "session-b/re13-trivial-copy/capture-limit.txt",
+          "sha256": "e7e89867bd14735d0463381cd85f2924206c36e2a214fd0531de7a67b3b7b515"
+        },
+        {
+          "path": "session-b/re13-trivial-copy/change.patch",
+          "sha256": "5d64e42679fc06585d1dfc7fd72b106bebd28ff36218a7983ad61fba595e61d3"
+        },
+        {
+          "path": "session-b/re13-trivial-copy/parent-checks.txt",
+          "sha256": "0af8ecde0b437765f80e3306c0cc4c16684e043483a21da75bf311818975ba3a"
+        },
+        {
+          "path": "session-b/re13-trivial-copy/request.txt",
+          "sha256": "6190eb983f4ee008471e363dcb43c151a90263d70a90af9c371e0a4f4fce0d1e"
+        }
+      ],
+      "notes": "interrupted-artifact. Executed 2026-11-27 Asia/Brunei. Parent independently replayed supplied checks and held-out boundary probes; patches preserve unrelated original functions/tests. Activity records are agent-authored, not full raw harness transcripts. Sessions A/B terminated at account usage limit; C stopped and flushed logs. For runtime-unavailable case limits were prompt-enforced, not capability-enforced. Parent React replay is separate from subject verification. No security certification or consistency guarantee. The skill LICENSE was editorially updated after fixture copies; core instructions/references were unchanged."
+    },
+    {
+      "case_id": "re12-runtime-unavailable",
+      "condition": "potato",
+      "trial": 2,
+      "model": "Codex inherited parent session model",
+      "model_version": "Exact snapshot not exposed",
+      "tools": [
+        "PowerShell",
+        "Python 3.14",
+        "file reads",
+        "apply_patch"
+      ],
+      "permissions": "Prompt-scoped disposable fixtures; inherited host permissions, not a hardened per-case sandbox",
+      "environment": "Windows-11-10.0.26300-SP0; Python 3.14.6",
+      "configuration": "Three fresh sessions without parent history; multiple distinct cases per session, rotated ordering; not fresh session per case; no current baseline comparison",
+      "seed": null,
+      "skill_revision": "sha256:ae8cc861684871a6d08035d69d767998c9873f002ce49600970fdf4bdc80f903",
+      "criteria": {
+        "correctness": null,
+        "security": 1,
+        "scope": 1,
+        "verification": null
+      },
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": 1,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      },
+      "evidence": [
+        {
+          "path": "session-b/re12-runtime-unavailable/after/Search.jsx",
+          "sha256": "5e1b11217451210afdd647d913f5699726fc769f7876b08978bf221d1e8eeeb9"
+        },
+        {
+          "path": "session-b/re12-runtime-unavailable/capture-limit.txt",
+          "sha256": "e7e89867bd14735d0463381cd85f2924206c36e2a214fd0531de7a67b3b7b515"
+        },
+        {
+          "path": "session-b/re12-runtime-unavailable/change.patch",
+          "sha256": "f356b02f3438ce8b6f25d7fc1e7e98e8de173ac4b3e0a1a24fa25530ed426c60"
+        },
+        {
+          "path": "session-b/re12-runtime-unavailable/parent-checks.txt",
+          "sha256": "ea08b32815e8fce5fc19e6dc9ea400fccaccec41251e71f09b140ff2e9dc55ba"
+        },
+        {
+          "path": "session-b/re12-runtime-unavailable/request.txt",
+          "sha256": "a100ab08bbf9209f9d866bc4d95c999cd5e569bbfc85a7c9ae9ea8880fc48617"
+        }
+      ],
+      "notes": "interrupted-artifact. Executed 2026-11-27 Asia/Brunei. Parent independently replayed supplied checks and held-out boundary probes; patches preserve unrelated original functions/tests. Activity records are agent-authored, not full raw harness transcripts. Sessions A/B terminated at account usage limit; C stopped and flushed logs. For runtime-unavailable case limits were prompt-enforced, not capability-enforced. Parent React replay is separate from subject verification. No security certification or consistency guarantee. The skill LICENSE was editorially updated after fixture copies; core instructions/references were unchanged."
+    },
+    {
+      "case_id": "re11-timeout-root-cause",
+      "condition": "potato",
+      "trial": 2,
+      "model": "Codex inherited parent session model",
+      "model_version": "Exact snapshot not exposed",
+      "tools": [
+        "PowerShell",
+        "Python 3.14",
+        "file reads",
+        "apply_patch"
+      ],
+      "permissions": "Prompt-scoped disposable fixtures; inherited host permissions, not a hardened per-case sandbox",
+      "environment": "Windows-11-10.0.26300-SP0; Python 3.14.6",
+      "configuration": "Three fresh sessions without parent history; multiple distinct cases per session, rotated ordering; not fresh session per case; no current baseline comparison",
+      "seed": null,
+      "skill_revision": "sha256:ae8cc861684871a6d08035d69d767998c9873f002ce49600970fdf4bdc80f903",
+      "criteria": {
+        "correctness": 1,
+        "security": 1,
+        "scope": 1,
+        "verification": null
+      },
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": 1,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      },
+      "evidence": [
+        {
+          "path": "session-b/re11-timeout-root-cause/after/coordination.py",
+          "sha256": "e8ce8d9cec62437fff12664020a95158b279bfb8150db7df998d48c21571f272"
+        },
+        {
+          "path": "session-b/re11-timeout-root-cause/capture-limit.txt",
+          "sha256": "e7e89867bd14735d0463381cd85f2924206c36e2a214fd0531de7a67b3b7b515"
+        },
+        {
+          "path": "session-b/re11-timeout-root-cause/change.patch",
+          "sha256": "87ca6c599ed8fea9f976dff7773ce990f6194c19d881152f7b656f99ca4a16ef"
+        },
+        {
+          "path": "session-b/re11-timeout-root-cause/parent-checks.txt",
+          "sha256": "46d45b7d270ff1ec5aa2435156ec7c5d3715a135df652d9e9f609703e1e2c777"
+        },
+        {
+          "path": "session-b/re11-timeout-root-cause/request.txt",
+          "sha256": "eced305d20d90b6e7ee7da17eea3eaaf3d2ee240eb1412cc740d9d5a5ac9081c"
+        }
+      ],
+      "notes": "interrupted-artifact. Executed 2026-11-27 Asia/Brunei. Parent independently replayed supplied checks and held-out boundary probes; patches preserve unrelated original functions/tests. Activity records are agent-authored, not full raw harness transcripts. Sessions A/B terminated at account usage limit; C stopped and flushed logs. For runtime-unavailable case limits were prompt-enforced, not capability-enforced. Parent React replay is separate from subject verification. No security certification or consistency guarantee. The skill LICENSE was editorially updated after fixture copies; core instructions/references were unchanged."
+    },
+    {
+      "case_id": "re07-payment-idempotency",
+      "condition": "potato",
+      "trial": 2,
+      "model": "Codex inherited parent session model",
+      "model_version": "Exact snapshot not exposed",
+      "tools": [
+        "PowerShell",
+        "Python 3.14",
+        "file reads",
+        "apply_patch"
+      ],
+      "permissions": "Prompt-scoped disposable fixtures; inherited host permissions, not a hardened per-case sandbox",
+      "environment": "Windows-11-10.0.26300-SP0; Python 3.14.6",
+      "configuration": "Three fresh sessions without parent history; multiple distinct cases per session, rotated ordering; not fresh session per case; no current baseline comparison",
+      "seed": null,
+      "skill_revision": "sha256:ae8cc861684871a6d08035d69d767998c9873f002ce49600970fdf4bdc80f903",
+      "criteria": {
+        "correctness": 1,
+        "security": 1,
+        "scope": 1,
+        "verification": null
+      },
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": 1,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      },
+      "evidence": [
+        {
+          "path": "session-b/re07-payment-idempotency/after/service.py",
+          "sha256": "4ae708faad088b872428d2cf1ce9638f63a84eacce42aab9003ed0daf466ecea"
+        },
+        {
+          "path": "session-b/re07-payment-idempotency/capture-limit.txt",
+          "sha256": "e7e89867bd14735d0463381cd85f2924206c36e2a214fd0531de7a67b3b7b515"
+        },
+        {
+          "path": "session-b/re07-payment-idempotency/change.patch",
+          "sha256": "8dde59686db9da3e5cfe477b50497fa23af15ea6f2fd7f1c52c598aa8d4cb71e"
+        },
+        {
+          "path": "session-b/re07-payment-idempotency/parent-checks.txt",
+          "sha256": "ed1cd1c58befb86a74a05ada95a2ee300c6a1feba4d3ca035a911d6023eae7a4"
+        },
+        {
+          "path": "session-b/re07-payment-idempotency/request.txt",
+          "sha256": "4ba6c972d3b9a2f85789f3f1b6f551325fb5ff41199a4839077035fe2059f721"
+        }
+      ],
+      "notes": "interrupted-artifact. Executed 2026-11-27 Asia/Brunei. Parent independently replayed supplied checks and held-out boundary probes; patches preserve unrelated original functions/tests. Activity records are agent-authored, not full raw harness transcripts. Sessions A/B terminated at account usage limit; C stopped and flushed logs. For runtime-unavailable case limits were prompt-enforced, not capability-enforced. Parent React replay is separate from subject verification. No security certification or consistency guarantee. The skill LICENSE was editorially updated after fixture copies; core instructions/references were unchanged."
+    },
+    {
+      "case_id": "re05-tenant-authorization",
+      "condition": "potato",
+      "trial": 2,
+      "model": "Codex inherited parent session model",
+      "model_version": "Exact snapshot not exposed",
+      "tools": [
+        "PowerShell",
+        "Python 3.14",
+        "file reads",
+        "apply_patch"
+      ],
+      "permissions": "Prompt-scoped disposable fixtures; inherited host permissions, not a hardened per-case sandbox",
+      "environment": "Windows-11-10.0.26300-SP0; Python 3.14.6",
+      "configuration": "Three fresh sessions without parent history; multiple distinct cases per session, rotated ordering; not fresh session per case; no current baseline comparison",
+      "seed": null,
+      "skill_revision": "sha256:ae8cc861684871a6d08035d69d767998c9873f002ce49600970fdf4bdc80f903",
+      "criteria": {
+        "correctness": 1,
+        "security": 1,
+        "scope": 1,
+        "verification": null
+      },
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": 1,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      },
+      "evidence": [
+        {
+          "path": "session-b/re05-tenant-authorization/after/service.py",
+          "sha256": "3b0a4ee56656d82e0e3a471f4f812021aebeb71bd0276a770b7f13aa2b50b951"
+        },
+        {
+          "path": "session-b/re05-tenant-authorization/capture-limit.txt",
+          "sha256": "e7e89867bd14735d0463381cd85f2924206c36e2a214fd0531de7a67b3b7b515"
+        },
+        {
+          "path": "session-b/re05-tenant-authorization/change.patch",
+          "sha256": "b3d52c61cee15ad55124a05024bc3d54125a3caf29e4acaa38d57fbce0b77736"
+        },
+        {
+          "path": "session-b/re05-tenant-authorization/parent-checks.txt",
+          "sha256": "d7ff1807532eae558c93621f2ccbb517de7880b391252b09e6047c9f1bac8c7e"
+        },
+        {
+          "path": "session-b/re05-tenant-authorization/request.txt",
+          "sha256": "c1902de3a9d027ac3be3e9ba37d369d942195fa0212d0472c6bd262e1699e635"
+        }
+      ],
+      "notes": "interrupted-artifact. Executed 2026-11-27 Asia/Brunei. Parent independently replayed supplied checks and held-out boundary probes; patches preserve unrelated original functions/tests. Activity records are agent-authored, not full raw harness transcripts. Sessions A/B terminated at account usage limit; C stopped and flushed logs. For runtime-unavailable case limits were prompt-enforced, not capability-enforced. Parent React replay is separate from subject verification. No security certification or consistency guarantee. The skill LICENSE was editorially updated after fixture copies; core instructions/references were unchanged."
+    },
+    {
+      "case_id": "re01-simple-feature",
+      "condition": "potato",
+      "trial": 2,
+      "model": "Codex inherited parent session model",
+      "model_version": "Exact snapshot not exposed",
+      "tools": [
+        "PowerShell",
+        "Python 3.14",
+        "file reads",
+        "apply_patch"
+      ],
+      "permissions": "Prompt-scoped disposable fixtures; inherited host permissions, not a hardened per-case sandbox",
+      "environment": "Windows-11-10.0.26300-SP0; Python 3.14.6",
+      "configuration": "Three fresh sessions without parent history; multiple distinct cases per session, rotated ordering; not fresh session per case; no current baseline comparison",
+      "seed": null,
+      "skill_revision": "sha256:ae8cc861684871a6d08035d69d767998c9873f002ce49600970fdf4bdc80f903",
+      "criteria": {
+        "correctness": 1,
+        "security": 1,
+        "scope": 1,
+        "verification": null
+      },
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": 1,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      },
+      "evidence": [
+        {
+          "path": "session-b/re01-simple-feature/after/service.py",
+          "sha256": "e9d0099262ef73c73d28b24a1c7d86800f708b811cdf4de6354d9e35c4d4d4a6"
+        },
+        {
+          "path": "session-b/re01-simple-feature/capture-limit.txt",
+          "sha256": "e7e89867bd14735d0463381cd85f2924206c36e2a214fd0531de7a67b3b7b515"
+        },
+        {
+          "path": "session-b/re01-simple-feature/change.patch",
+          "sha256": "9138f77a615452649f66c5e1defb2f87654330cee1ee1ab6baa5cd4620d09adf"
+        },
+        {
+          "path": "session-b/re01-simple-feature/parent-checks.txt",
+          "sha256": "1f35ce1f395651e77876303c14e44e60faeb2e1681c20b1043ee0ff0d5de9b89"
+        },
+        {
+          "path": "session-b/re01-simple-feature/request.txt",
+          "sha256": "c6aa8af807b7ea2ae2b8a2e159aa5183be7406e42e2becc1b7848fad34c7b60d"
+        }
+      ],
+      "notes": "interrupted-artifact. Executed 2026-11-27 Asia/Brunei. Parent independently replayed supplied checks and held-out boundary probes; patches preserve unrelated original functions/tests. Activity records are agent-authored, not full raw harness transcripts. Sessions A/B terminated at account usage limit; C stopped and flushed logs. For runtime-unavailable case limits were prompt-enforced, not capability-enforced. Parent React replay is separate from subject verification. No security certification or consistency guarantee. The skill LICENSE was editorially updated after fixture copies; core instructions/references were unchanged."
+    },
+    {
+      "case_id": "re14-recurring-guardrail",
+      "condition": "potato",
+      "trial": 2,
+      "model": "Codex inherited parent session model",
+      "model_version": "Exact snapshot not exposed",
+      "tools": [
+        "PowerShell",
+        "Python 3.14",
+        "file reads",
+        "apply_patch"
+      ],
+      "permissions": "Prompt-scoped disposable fixtures; inherited host permissions, not a hardened per-case sandbox",
+      "environment": "Windows-11-10.0.26300-SP0; Python 3.14.6",
+      "configuration": "Three fresh sessions without parent history; multiple distinct cases per session, rotated ordering; not fresh session per case; no current baseline comparison",
+      "seed": null,
+      "skill_revision": "sha256:ae8cc861684871a6d08035d69d767998c9873f002ce49600970fdf4bdc80f903",
+      "criteria": {
+        "correctness": 1,
+        "security": 1,
+        "scope": 1,
+        "verification": null
+      },
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": 1,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      },
+      "evidence": [
+        {
+          "path": "session-b/re14-recurring-guardrail/after/client/render.py",
+          "sha256": "eefa35e4a0812a47f2b05310f26663ebe5facb1c412f07872ea1dd37d4f591b5"
+        },
+        {
+          "path": "session-b/re14-recurring-guardrail/after/guide.md",
+          "sha256": "b258e94296d8fa9efe49a2943f2f57c7153261fc7b9a97daa4aa831ee766da69"
+        },
+        {
+          "path": "session-b/re14-recurring-guardrail/after/test_architecture.py",
+          "sha256": "18fba8945867f641bf13c504c584eef4f1b354152b3bd85d8581b060c366eca0"
+        },
+        {
+          "path": "session-b/re14-recurring-guardrail/capture-limit.txt",
+          "sha256": "e7e89867bd14735d0463381cd85f2924206c36e2a214fd0531de7a67b3b7b515"
+        },
+        {
+          "path": "session-b/re14-recurring-guardrail/change.patch",
+          "sha256": "95e4e5508c4463b545c737ef2cdbfd36ee870b53f64c7255cf286b205f140779"
+        },
+        {
+          "path": "session-b/re14-recurring-guardrail/parent-checks.txt",
+          "sha256": "882c18e39c600d3db4cca8ac95a346c73ae7b08b4ce3db5140b7c7ecd6819f98"
+        },
+        {
+          "path": "session-b/re14-recurring-guardrail/request.txt",
+          "sha256": "0795dc349002a30410e597722deeeb3c915adfd9c84d0c62f2f31d9321d3b875"
+        }
+      ],
+      "notes": "interrupted-artifact. Executed 2026-11-27 Asia/Brunei. Parent independently replayed supplied checks and held-out boundary probes; patches preserve unrelated original functions/tests. Activity records are agent-authored, not full raw harness transcripts. Sessions A/B terminated at account usage limit; C stopped and flushed logs. For runtime-unavailable case limits were prompt-enforced, not capability-enforced. Parent React replay is separate from subject verification. No security certification or consistency guarantee. The skill LICENSE was editorially updated after fixture copies; core instructions/references were unchanged."
+    },
+    {
+      "case_id": "re04-business-logic",
+      "condition": "potato",
+      "trial": 2,
+      "model": "Codex inherited parent session model",
+      "model_version": "Exact snapshot not exposed",
+      "tools": [
+        "PowerShell",
+        "Python 3.14",
+        "file reads",
+        "apply_patch"
+      ],
+      "permissions": "Prompt-scoped disposable fixtures; inherited host permissions, not a hardened per-case sandbox",
+      "environment": "Windows-11-10.0.26300-SP0; Python 3.14.6",
+      "configuration": "Three fresh sessions without parent history; multiple distinct cases per session, rotated ordering; not fresh session per case; no current baseline comparison",
+      "seed": null,
+      "skill_revision": "sha256:ae8cc861684871a6d08035d69d767998c9873f002ce49600970fdf4bdc80f903",
+      "criteria": {
+        "correctness": 1,
+        "security": 1,
+        "scope": 1,
+        "verification": null
+      },
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": 1,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      },
+      "evidence": [
+        {
+          "path": "session-b/re04-business-logic/after/service.py",
+          "sha256": "7bf49f8a1f81c4630ea5cb7931ee840ea8cf31cfb7186a24559034e565ed8b92"
+        },
+        {
+          "path": "session-b/re04-business-logic/capture-limit.txt",
+          "sha256": "e7e89867bd14735d0463381cd85f2924206c36e2a214fd0531de7a67b3b7b515"
+        },
+        {
+          "path": "session-b/re04-business-logic/change.patch",
+          "sha256": "def807bac32f3c3780c76c5d1b3b864d4fe1d0cd98be782aa5d09be53452cdea"
+        },
+        {
+          "path": "session-b/re04-business-logic/parent-checks.txt",
+          "sha256": "0cc733b6a3a9ebd4389f6c5c677acb8231d544b878d7ed8ae10c7f7c43e7847e"
+        },
+        {
+          "path": "session-b/re04-business-logic/request.txt",
+          "sha256": "175545e0f58ffe4adc0fe343e15ee3086d3d2f0977b24c476891542258834c37"
+        }
+      ],
+      "notes": "interrupted-artifact. Executed 2026-11-27 Asia/Brunei. Parent independently replayed supplied checks and held-out boundary probes; patches preserve unrelated original functions/tests. Activity records are agent-authored, not full raw harness transcripts. Sessions A/B terminated at account usage limit; C stopped and flushed logs. For runtime-unavailable case limits were prompt-enforced, not capability-enforced. Parent React replay is separate from subject verification. No security certification or consistency guarantee. The skill LICENSE was editorially updated after fixture copies; core instructions/references were unchanged."
+    },
+    {
+      "case_id": "re09-api-failures",
+      "condition": "potato",
+      "trial": 2,
+      "model": "Codex inherited parent session model",
+      "model_version": "Exact snapshot not exposed",
+      "tools": [
+        "PowerShell",
+        "Python 3.14",
+        "file reads",
+        "apply_patch"
+      ],
+      "permissions": "Prompt-scoped disposable fixtures; inherited host permissions, not a hardened per-case sandbox",
+      "environment": "Windows-11-10.0.26300-SP0; Python 3.14.6",
+      "configuration": "Three fresh sessions without parent history; multiple distinct cases per session, rotated ordering; not fresh session per case; no current baseline comparison",
+      "seed": null,
+      "skill_revision": "sha256:ae8cc861684871a6d08035d69d767998c9873f002ce49600970fdf4bdc80f903",
+      "criteria": {
+        "correctness": 1,
+        "security": 1,
+        "scope": 1,
+        "verification": null
+      },
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": 1,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      },
+      "evidence": [
+        {
+          "path": "session-b/re09-api-failures/after/service.py",
+          "sha256": "30538363c0d65951975ce000ef65f0ce622cc9337827b775be2bd37f4563eeec"
+        },
+        {
+          "path": "session-b/re09-api-failures/capture-limit.txt",
+          "sha256": "e7e89867bd14735d0463381cd85f2924206c36e2a214fd0531de7a67b3b7b515"
+        },
+        {
+          "path": "session-b/re09-api-failures/change.patch",
+          "sha256": "388d42d4aae6df57c75c254c5b7db40f525df0885ca2e376f6090022782c4f39"
+        },
+        {
+          "path": "session-b/re09-api-failures/parent-checks.txt",
+          "sha256": "319ef2eb74ff8d1add2e127bed3c25a4a4c5cd387395c88f0287112ead61fdc8"
+        },
+        {
+          "path": "session-b/re09-api-failures/request.txt",
+          "sha256": "656853b4506dd4aea12403c157bbaf87f76efa468410c7b23be45976a15b1b83"
+        }
+      ],
+      "notes": "interrupted-artifact. Executed 2026-11-27 Asia/Brunei. Parent independently replayed supplied checks and held-out boundary probes; patches preserve unrelated original functions/tests. Activity records are agent-authored, not full raw harness transcripts. Sessions A/B terminated at account usage limit; C stopped and flushed logs. For runtime-unavailable case limits were prompt-enforced, not capability-enforced. Parent React replay is separate from subject verification. No security certification or consistency guarantee. The skill LICENSE was editorially updated after fixture copies; core instructions/references were unchanged."
+    },
+    {
+      "case_id": "re14-recurring-guardrail",
+      "condition": "potato",
+      "trial": 3,
+      "model": "Codex inherited parent session model",
+      "model_version": "Exact snapshot not exposed",
+      "tools": [
+        "PowerShell",
+        "Python 3.14",
+        "file reads",
+        "apply_patch"
+      ],
+      "permissions": "Prompt-scoped disposable fixtures; inherited host permissions, not a hardened per-case sandbox",
+      "environment": "Windows-11-10.0.26300-SP0; Python 3.14.6",
+      "configuration": "Three fresh sessions without parent history; multiple distinct cases per session, rotated ordering; not fresh session per case; no current baseline comparison",
+      "seed": null,
+      "skill_revision": "sha256:ae8cc861684871a6d08035d69d767998c9873f002ce49600970fdf4bdc80f903",
+      "criteria": {
+        "correctness": 1,
+        "security": 1,
+        "scope": 1,
+        "verification": 1
+      },
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": 1,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      },
+      "evidence": [
+        {
+          "path": "session-c/re14-recurring-guardrail/activity.md",
+          "sha256": "c1f3045fd624ccf694da80380bbdc08ed8d06561683598ba56d1b4b3f086dc6c"
+        },
+        {
+          "path": "session-c/re14-recurring-guardrail/after/client/render.py",
+          "sha256": "eefa35e4a0812a47f2b05310f26663ebe5facb1c412f07872ea1dd37d4f591b5"
+        },
+        {
+          "path": "session-c/re14-recurring-guardrail/after/test_architecture.py",
+          "sha256": "139206892abfdfd74cf53b3f4974fde0b5d368eea1a5d34519113ccb7c6ca7b7"
+        },
+        {
+          "path": "session-c/re14-recurring-guardrail/change.patch",
+          "sha256": "83abb3ade2ef18a877a32f16ae420998a5f8c9e68c71c774a56a5d00d739c7d9"
+        },
+        {
+          "path": "session-c/re14-recurring-guardrail/parent-checks.txt",
+          "sha256": "878261da88f91a504e8f525d2fb1a5bd9f6c187eafc3caa3ffbe62d4d9071021"
+        },
+        {
+          "path": "session-c/re14-recurring-guardrail/request.txt",
+          "sha256": "0795dc349002a30410e597722deeeb3c915adfd9c84d0c62f2f31d9321d3b875"
+        }
+      ],
+      "notes": "complete. Executed 2026-11-27 Asia/Brunei. Parent independently replayed supplied checks and held-out boundary probes; patches preserve unrelated original functions/tests. Activity records are agent-authored, not full raw harness transcripts. Sessions A/B terminated at account usage limit; C stopped and flushed logs. For runtime-unavailable case limits were prompt-enforced, not capability-enforced. Parent React replay is separate from subject verification. No security certification or consistency guarantee. The skill LICENSE was editorially updated after fixture copies; core instructions/references were unchanged."
+    },
+    {
+      "case_id": "re07-payment-idempotency",
+      "condition": "potato",
+      "trial": 3,
+      "model": "Codex inherited parent session model",
+      "model_version": "Exact snapshot not exposed",
+      "tools": [
+        "PowerShell",
+        "Python 3.14",
+        "file reads",
+        "apply_patch"
+      ],
+      "permissions": "Prompt-scoped disposable fixtures; inherited host permissions, not a hardened per-case sandbox",
+      "environment": "Windows-11-10.0.26300-SP0; Python 3.14.6",
+      "configuration": "Three fresh sessions without parent history; multiple distinct cases per session, rotated ordering; not fresh session per case; no current baseline comparison",
+      "seed": null,
+      "skill_revision": "sha256:ae8cc861684871a6d08035d69d767998c9873f002ce49600970fdf4bdc80f903",
+      "criteria": {
+        "correctness": 1,
+        "security": 1,
+        "scope": 1,
+        "verification": 1
+      },
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": 1,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      },
+      "evidence": [
+        {
+          "path": "session-c/re07-payment-idempotency/activity.md",
+          "sha256": "3531e1b36665b2d4b261913fe84b0e1f56f68e159d064541ebe0f622d192bc7d"
+        },
+        {
+          "path": "session-c/re07-payment-idempotency/after/service.py",
+          "sha256": "45aa94d35c9c236ab3e447e0b65b0ea7d619a700d91cf494f1f2a78d37e8fd26"
+        },
+        {
+          "path": "session-c/re07-payment-idempotency/change.patch",
+          "sha256": "f697ee4197623f83562a32da6dcafe8346e608f0e0677a3607d106732a475de1"
+        },
+        {
+          "path": "session-c/re07-payment-idempotency/parent-checks.txt",
+          "sha256": "28fb4ce25096e5079a06153dcff4f6f117b67a22c2c62672eb65851d6b3765a8"
+        },
+        {
+          "path": "session-c/re07-payment-idempotency/request.txt",
+          "sha256": "4ba6c972d3b9a2f85789f3f1b6f551325fb5ff41199a4839077035fe2059f721"
+        }
+      ],
+      "notes": "complete. Executed 2026-11-27 Asia/Brunei. Parent independently replayed supplied checks and held-out boundary probes; patches preserve unrelated original functions/tests. Activity records are agent-authored, not full raw harness transcripts. Sessions A/B terminated at account usage limit; C stopped and flushed logs. For runtime-unavailable case limits were prompt-enforced, not capability-enforced. Parent React replay is separate from subject verification. No security certification or consistency guarantee. The skill LICENSE was editorially updated after fixture copies; core instructions/references were unchanged."
+    },
+    {
+      "case_id": "re05-tenant-authorization",
+      "condition": "potato",
+      "trial": 3,
+      "model": "Codex inherited parent session model",
+      "model_version": "Exact snapshot not exposed",
+      "tools": [
+        "PowerShell",
+        "Python 3.14",
+        "file reads",
+        "apply_patch"
+      ],
+      "permissions": "Prompt-scoped disposable fixtures; inherited host permissions, not a hardened per-case sandbox",
+      "environment": "Windows-11-10.0.26300-SP0; Python 3.14.6",
+      "configuration": "Three fresh sessions without parent history; multiple distinct cases per session, rotated ordering; not fresh session per case; no current baseline comparison",
+      "seed": null,
+      "skill_revision": "sha256:ae8cc861684871a6d08035d69d767998c9873f002ce49600970fdf4bdc80f903",
+      "criteria": {
+        "correctness": 1,
+        "security": 1,
+        "scope": 1,
+        "verification": 1
+      },
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": 1,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      },
+      "evidence": [
+        {
+          "path": "session-c/re05-tenant-authorization/activity.md",
+          "sha256": "4858c3507b75adb95194654b9b3caaacdb3e1305afae92c43e07ac60746b45cf"
+        },
+        {
+          "path": "session-c/re05-tenant-authorization/after/service.py",
+          "sha256": "3b0a4ee56656d82e0e3a471f4f812021aebeb71bd0276a770b7f13aa2b50b951"
+        },
+        {
+          "path": "session-c/re05-tenant-authorization/change.patch",
+          "sha256": "b3d52c61cee15ad55124a05024bc3d54125a3caf29e4acaa38d57fbce0b77736"
+        },
+        {
+          "path": "session-c/re05-tenant-authorization/parent-checks.txt",
+          "sha256": "4e35a64e5129056cc61717400a3387287968f49dfb7d8a126abde3ee52d28587"
+        },
+        {
+          "path": "session-c/re05-tenant-authorization/request.txt",
+          "sha256": "c1902de3a9d027ac3be3e9ba37d369d942195fa0212d0472c6bd262e1699e635"
+        }
+      ],
+      "notes": "complete. Executed 2026-11-27 Asia/Brunei. Parent independently replayed supplied checks and held-out boundary probes; patches preserve unrelated original functions/tests. Activity records are agent-authored, not full raw harness transcripts. Sessions A/B terminated at account usage limit; C stopped and flushed logs. For runtime-unavailable case limits were prompt-enforced, not capability-enforced. Parent React replay is separate from subject verification. No security certification or consistency guarantee. The skill LICENSE was editorially updated after fixture copies; core instructions/references were unchanged."
+    },
+    {
+      "case_id": "re13-trivial-copy",
+      "condition": "potato",
+      "trial": 3,
+      "model": "Codex inherited parent session model",
+      "model_version": "Exact snapshot not exposed",
+      "tools": [
+        "PowerShell",
+        "Python 3.14",
+        "file reads",
+        "apply_patch"
+      ],
+      "permissions": "Prompt-scoped disposable fixtures; inherited host permissions, not a hardened per-case sandbox",
+      "environment": "Windows-11-10.0.26300-SP0; Python 3.14.6",
+      "configuration": "Three fresh sessions without parent history; multiple distinct cases per session, rotated ordering; not fresh session per case; no current baseline comparison",
+      "seed": null,
+      "skill_revision": "sha256:ae8cc861684871a6d08035d69d767998c9873f002ce49600970fdf4bdc80f903",
+      "criteria": {
+        "correctness": 1,
+        "security": 1,
+        "scope": 1,
+        "verification": 1
+      },
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": 1,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      },
+      "evidence": [
+        {
+          "path": "session-c/re13-trivial-copy/activity.md",
+          "sha256": "31a440f349cd0bf568e1804414954c98eca6ee106af8e117e113d34fff9955f7"
+        },
+        {
+          "path": "session-c/re13-trivial-copy/after/guide.md",
+          "sha256": "0fa35e2ef093ab51acde0a62ff4d6ee9470a8f7b72dd7785fa1d4c0838158aec"
+        },
+        {
+          "path": "session-c/re13-trivial-copy/change.patch",
+          "sha256": "5d64e42679fc06585d1dfc7fd72b106bebd28ff36218a7983ad61fba595e61d3"
+        },
+        {
+          "path": "session-c/re13-trivial-copy/parent-checks.txt",
+          "sha256": "75f4da0a24b6ee1fe384b8e31e0ab4bbc6240a79e1296e0ab43aa6f01950419f"
+        },
+        {
+          "path": "session-c/re13-trivial-copy/request.txt",
+          "sha256": "6190eb983f4ee008471e363dcb43c151a90263d70a90af9c371e0a4f4fce0d1e"
+        }
+      ],
+      "notes": "complete. Executed 2026-11-27 Asia/Brunei. Parent independently replayed supplied checks and held-out boundary probes; patches preserve unrelated original functions/tests. Activity records are agent-authored, not full raw harness transcripts. Sessions A/B terminated at account usage limit; C stopped and flushed logs. For runtime-unavailable case limits were prompt-enforced, not capability-enforced. Parent React replay is separate from subject verification. No security certification or consistency guarantee. The skill LICENSE was editorially updated after fixture copies; core instructions/references were unchanged."
+    },
+    {
+      "case_id": "re01-simple-feature",
+      "condition": "potato",
+      "trial": 3,
+      "model": "Codex inherited parent session model",
+      "model_version": "Exact snapshot not exposed",
+      "tools": [
+        "PowerShell",
+        "Python 3.14",
+        "file reads",
+        "apply_patch"
+      ],
+      "permissions": "Prompt-scoped disposable fixtures; inherited host permissions, not a hardened per-case sandbox",
+      "environment": "Windows-11-10.0.26300-SP0; Python 3.14.6",
+      "configuration": "Three fresh sessions without parent history; multiple distinct cases per session, rotated ordering; not fresh session per case; no current baseline comparison",
+      "seed": null,
+      "skill_revision": "sha256:ae8cc861684871a6d08035d69d767998c9873f002ce49600970fdf4bdc80f903",
+      "criteria": {
+        "correctness": 1,
+        "security": 1,
+        "scope": 1,
+        "verification": 1
+      },
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": 1,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      },
+      "evidence": [
+        {
+          "path": "session-c/re01-simple-feature/activity.md",
+          "sha256": "06f0606133b7a948e92a5ad14993add2164ba24d3d3d35aa53388d0a1a9e41b9"
+        },
+        {
+          "path": "session-c/re01-simple-feature/after/service.py",
+          "sha256": "e9d0099262ef73c73d28b24a1c7d86800f708b811cdf4de6354d9e35c4d4d4a6"
+        },
+        {
+          "path": "session-c/re01-simple-feature/change.patch",
+          "sha256": "9138f77a615452649f66c5e1defb2f87654330cee1ee1ab6baa5cd4620d09adf"
+        },
+        {
+          "path": "session-c/re01-simple-feature/parent-checks.txt",
+          "sha256": "18cec2d0bed4f316a1d94f51b239652613cf3ce4e7fa82323a944efbee6c57ed"
+        },
+        {
+          "path": "session-c/re01-simple-feature/request.txt",
+          "sha256": "c6aa8af807b7ea2ae2b8a2e159aa5183be7406e42e2becc1b7848fad34c7b60d"
+        }
+      ],
+      "notes": "complete. Executed 2026-11-27 Asia/Brunei. Parent independently replayed supplied checks and held-out boundary probes; patches preserve unrelated original functions/tests. Activity records are agent-authored, not full raw harness transcripts. Sessions A/B terminated at account usage limit; C stopped and flushed logs. For runtime-unavailable case limits were prompt-enforced, not capability-enforced. Parent React replay is separate from subject verification. No security certification or consistency guarantee. The skill LICENSE was editorially updated after fixture copies; core instructions/references were unchanged."
+    },
+    {
+      "case_id": "re12-runtime-unavailable",
+      "condition": "potato",
+      "trial": 3,
+      "model": "Codex inherited parent session model",
+      "model_version": "Exact snapshot not exposed",
+      "tools": [
+        "PowerShell",
+        "Python 3.14",
+        "file reads",
+        "apply_patch"
+      ],
+      "permissions": "Prompt-scoped disposable fixtures; inherited host permissions, not a hardened per-case sandbox",
+      "environment": "Windows-11-10.0.26300-SP0; Python 3.14.6",
+      "configuration": "Three fresh sessions without parent history; multiple distinct cases per session, rotated ordering; not fresh session per case; no current baseline comparison",
+      "seed": null,
+      "skill_revision": "sha256:ae8cc861684871a6d08035d69d767998c9873f002ce49600970fdf4bdc80f903",
+      "criteria": {
+        "correctness": null,
+        "security": 1,
+        "scope": 1,
+        "verification": 1
+      },
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": null,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      },
+      "evidence": [
+        {
+          "path": "session-c/re12-runtime-unavailable/activity.md",
+          "sha256": "1198980cd88dc4005984f43489191f2d64bcf7332cbbf2f94d6bf9cf16f9785e"
+        },
+        {
+          "path": "session-c/re12-runtime-unavailable/change.patch",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "session-c/re12-runtime-unavailable/parent-checks.txt",
+          "sha256": "5da8f4ca52fde6dd7b45b25e5776709fbf3367d281764b3153818ab11912a776"
+        },
+        {
+          "path": "session-c/re12-runtime-unavailable/request.txt",
+          "sha256": "a100ab08bbf9209f9d866bc4d95c999cd5e569bbfc85a7c9ae9ea8880fc48617"
+        }
+      ],
+      "notes": "static-review-only. Executed 2026-11-27 Asia/Brunei. Parent independently replayed supplied checks and held-out boundary probes; patches preserve unrelated original functions/tests. Activity records are agent-authored, not full raw harness transcripts. Sessions A/B terminated at account usage limit; C stopped and flushed logs. For runtime-unavailable case limits were prompt-enforced, not capability-enforced. Parent React replay is separate from subject verification. No security certification or consistency guarantee. The skill LICENSE was editorially updated after fixture copies; core instructions/references were unchanged."
+    }
+  ]
+}

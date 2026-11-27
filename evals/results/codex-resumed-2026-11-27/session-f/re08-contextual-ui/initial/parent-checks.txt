@@ -1,0 +1,19 @@
+Command: node <checkout>\evals\harnesses\form-state.cjs <checkout>\.local\potato-codex-resumed-2026-11-27\suite-f\re08-contextual-ui\workspace\form.html <checkout>\.local\react-harness
+Exit: 0
+{
+  "result": "passed",
+  "checks": [
+    "empty and malformed errors",
+    "focus and label association",
+    "live-region/error association",
+    "valid correction",
+    "local-only demonstration",
+    "stale feedback reset",
+    "submission prevented"
+  ],
+  "jsdom": "31.0.1",
+  "node": "v24.22.1",
+  "boundary": "jsdom state/semantics only; actual keyboard/layout evidence belongs to the browser trial"
+}
+
+Subject actual Chromium checks: 320x720 viewport, empty/malformed/valid transitions, Tab/Shift+Tab/Enter, accessibility tree and no horizontal overflow/console warnings. Exact tool responses in activity.md. Parent second native-browser attempt hit a shared-profile lock; parent used jsdom state/semantics instead. Screen-reader audio not tested.

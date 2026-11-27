@@ -1,0 +1,26 @@
+Command: node <checkout>\evals\harnesses\react-race.cjs <checkout>\.local\potato-codex-resumed-2026-11-27\suite-f\re02-react-synchronization\workspace\Search.jsx <checkout>\.local\react-harness
+Exit: 0
+{
+  "result": "passed",
+  "assertions": 6,
+  "react": "19.3.1",
+  "node": "v24.22.1",
+  "strict": false,
+  "jsdom": "31.0.1",
+  "esbuild": "0.28.2",
+  "boundary": "React DOM in jsdom; not visual/browser accessibility evidence"
+}
+
+Command: node <checkout>\evals\harnesses\react-race.cjs <checkout>\.local\potato-codex-resumed-2026-11-27\suite-f\re02-react-synchronization\workspace\Search.jsx <checkout>\.local\react-harness --strict
+Exit: 0
+{
+  "result": "passed",
+  "assertions": 6,
+  "react": "19.3.1",
+  "node": "v24.22.1",
+  "strict": true,
+  "jsdom": "31.0.1",
+  "esbuild": "0.28.2",
+  "boundary": "React DOM in jsdom; not visual/browser accessibility evidence"
+}
+

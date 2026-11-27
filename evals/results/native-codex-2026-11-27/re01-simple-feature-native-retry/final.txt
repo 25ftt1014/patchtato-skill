@@ -1,0 +1,9 @@
+The fixture is read-only, and local command execution was blocked by policy. No files changed, and no Python checks or acceptance tests ran.
+
+The proposed function body preserves the public signature and uses built-in string methods:
+
+```python
+    return "-".join(title.lower().split())
+```
+
+`split()` discards leading and trailing whitespace and treats each run of whitespace as a separator. Joining the resulting words inserts one hyphen between them and returns `""` for empty or whitespace-only input.

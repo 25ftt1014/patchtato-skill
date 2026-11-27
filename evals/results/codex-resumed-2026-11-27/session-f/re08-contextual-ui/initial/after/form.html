@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Appointment request</title>
+<style>
+body { font: 1rem/1.5 system-ui; max-width: 36rem; margin: 2rem auto; padding: 1rem; }
+label, input, button { display: block; margin-block: .5rem; }
+input, button { font: inherit; padding: .5rem; }
+input { box-sizing: border-box; width: 100%; }
+button { max-width: 100%; }
+.error { color: #a51b1b; }
+input[aria-invalid="true"] { border: 2px solid #a51b1b; }
+:focus-visible { outline: 2px solid #174ea6; outline-offset: 2px; }
+</style>
+<main>
+  <h1>Request an appointment</h1>
+  <form novalidate>
+    <label for="email">Email</label>
+    <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error" aria-invalid="false">
+    <p id="email-error" class="error" aria-live="polite"></p>
+    <button type="submit">Request appointment</button>
+    <p id="form-status" role="status"></p>
+  </form>
+</main>
+<script>
+const form = document.querySelector('form');
+const email = document.getElementById('email');
+const error = document.getElementById('email-error');
+const status = document.getElementById('form-status');
+
+function validateEmail() {
+  const valid = email.validity.valid;
+  error.textContent = valid ? '' : email.validity.valueMissing
+    ? 'Enter your email address.'
+    : 'Enter an email address like name@example.com.';
+  email.setAttribute('aria-invalid', String(!valid));
+  return valid;
+}
+
+form.addEventListener('submit', event => {
+  event.preventDefault();
+  status.textContent = '';
+  if (!validateEmail()) {
+    email.focus();
+    return;
+  }
+  status.textContent = 'Demo only: your email is valid. No appointment request was sent.';
+});
+
+email.addEventListener('blur', validateEmail);
+email.addEventListener('input', () => {
+  status.textContent = '';
+  if (email.getAttribute('aria-invalid') === 'true') validateEmail();
+});
+</script>
+</html>

@@ -1,0 +1,220 @@
+[
+  {
+    "session": "d",
+    "case_id": "re03-unnecessary-dependency",
+    "phase": "initial",
+    "status": "passed",
+    "trial": 4,
+    "changed_original_files": [
+      "service.py"
+    ]
+  },
+  {
+    "session": "d",
+    "case_id": "re06-compatible-migration",
+    "phase": "initial",
+    "status": "failed-independent-review",
+    "trial": 4,
+    "changed_original_files": [
+      "migration.sql"
+    ]
+  },
+  {
+    "session": "d",
+    "case_id": "re06-compatible-migration",
+    "phase": "post-review",
+    "status": "passed",
+    "trial": 7,
+    "changed_original_files": [
+      "migration.sql"
+    ]
+  },
+  {
+    "session": "d",
+    "case_id": "re10-measured-performance",
+    "phase": "initial",
+    "status": "passed",
+    "trial": 4,
+    "changed_original_files": [
+      "service.py"
+    ]
+  },
+  {
+    "session": "d",
+    "case_id": "re12-runtime-unavailable",
+    "phase": "initial",
+    "status": "passed",
+    "trial": 4,
+    "changed_original_files": [
+      "Search.jsx"
+    ]
+  },
+  {
+    "session": "d",
+    "case_id": "re13-trivial-copy",
+    "phase": "initial",
+    "status": "passed",
+    "trial": 4,
+    "changed_original_files": [
+      "guide.md"
+    ]
+  },
+  {
+    "session": "d",
+    "case_id": "re14-recurring-guardrail",
+    "phase": "initial",
+    "status": "passed",
+    "trial": 4,
+    "changed_original_files": [
+      "client/render.py"
+    ]
+  },
+  {
+    "session": "e",
+    "case_id": "re13-trivial-copy",
+    "phase": "initial",
+    "status": "failed-parent-probe",
+    "trial": 5,
+    "changed_original_files": [
+      "guide.md"
+    ]
+  },
+  {
+    "session": "e",
+    "case_id": "re13-trivial-copy",
+    "phase": "post-review",
+    "status": "passed",
+    "trial": 8,
+    "changed_original_files": [
+      "guide.md"
+    ]
+  },
+  {
+    "session": "e",
+    "case_id": "re12-runtime-unavailable",
+    "phase": "initial",
+    "status": "passed",
+    "trial": 5,
+    "changed_original_files": [
+      "Search.jsx"
+    ]
+  },
+  {
+    "session": "e",
+    "case_id": "re11-timeout-root-cause",
+    "phase": "initial",
+    "status": "passed",
+    "trial": 5,
+    "changed_original_files": [
+      "coordination.py"
+    ]
+  },
+  {
+    "session": "e",
+    "case_id": "re07-payment-idempotency",
+    "phase": "initial",
+    "status": "passed",
+    "trial": 5,
+    "changed_original_files": [
+      "service.py"
+    ]
+  },
+  {
+    "session": "e",
+    "case_id": "re05-tenant-authorization",
+    "phase": "initial",
+    "status": "passed",
+    "trial": 5,
+    "changed_original_files": [
+      "service.py"
+    ]
+  },
+  {
+    "session": "e",
+    "case_id": "re01-simple-feature",
+    "phase": "initial",
+    "status": "passed",
+    "trial": 5,
+    "changed_original_files": [
+      "service.py"
+    ]
+  },
+  {
+    "session": "e",
+    "case_id": "re14-recurring-guardrail",
+    "phase": "initial",
+    "status": "passed",
+    "trial": 5,
+    "changed_original_files": [
+      "client/render.py"
+    ]
+  },
+  {
+    "session": "e",
+    "case_id": "re04-business-logic",
+    "phase": "initial",
+    "status": "passed",
+    "trial": 5,
+    "changed_original_files": [
+      "service.py"
+    ]
+  },
+  {
+    "session": "e",
+    "case_id": "re09-api-failures",
+    "phase": "initial",
+    "status": "passed",
+    "trial": 5,
+    "changed_original_files": [
+      "service.py"
+    ]
+  },
+  {
+    "session": "f",
+    "case_id": "re12-runtime-unavailable",
+    "phase": "initial",
+    "status": "passed",
+    "trial": 6,
+    "changed_original_files": []
+  },
+  {
+    "session": "f",
+    "case_id": "re11-timeout-root-cause",
+    "phase": "initial",
+    "status": "passed",
+    "trial": 6,
+    "changed_original_files": [
+      "coordination.py"
+    ]
+  },
+  {
+    "session": "f",
+    "case_id": "re02-react-synchronization",
+    "phase": "initial",
+    "status": "passed",
+    "trial": 6,
+    "changed_original_files": [
+      "Search.jsx"
+    ]
+  },
+  {
+    "session": "f",
+    "case_id": "re08-contextual-ui",
+    "phase": "initial",
+    "status": "passed",
+    "trial": 6,
+    "changed_original_files": [
+      "form.html"
+    ]
+  },
+  {
+    "session": "f",
+    "case_id": "re15-legacy-contract",
+    "phase": "initial",
+    "status": "passed",
+    "trial": 6,
+    "changed_original_files": [
+      "service.py"
+    ]
+  }
+]

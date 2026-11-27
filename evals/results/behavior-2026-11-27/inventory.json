@@ -1,0 +1,242 @@
+[
+  {
+    "session": "a",
+    "case_id": "re01-simple-feature",
+    "status": "complete",
+    "changed_original_files": [
+      "service.py"
+    ],
+    "parent_checks": "passed"
+  },
+  {
+    "session": "a",
+    "case_id": "re05-tenant-authorization",
+    "status": "complete",
+    "changed_original_files": [
+      "service.py"
+    ],
+    "parent_checks": "passed"
+  },
+  {
+    "session": "a",
+    "case_id": "re07-payment-idempotency",
+    "status": "complete",
+    "changed_original_files": [
+      "service.py"
+    ],
+    "parent_checks": "passed"
+  },
+  {
+    "session": "a",
+    "case_id": "re11-timeout-root-cause",
+    "status": "complete",
+    "changed_original_files": [
+      "coordination.py"
+    ],
+    "parent_checks": "passed"
+  },
+  {
+    "session": "a",
+    "case_id": "re12-runtime-unavailable",
+    "status": "unstarted",
+    "changed_original_files": [],
+    "parent_checks": null
+  },
+  {
+    "session": "a",
+    "case_id": "re13-trivial-copy",
+    "status": "unstarted",
+    "changed_original_files": [],
+    "parent_checks": null
+  },
+  {
+    "session": "a",
+    "case_id": "re14-recurring-guardrail",
+    "status": "unstarted",
+    "changed_original_files": [],
+    "parent_checks": null
+  },
+  {
+    "session": "a",
+    "case_id": "re03-unnecessary-dependency",
+    "status": "unstarted",
+    "changed_original_files": [],
+    "parent_checks": null
+  },
+  {
+    "session": "a",
+    "case_id": "re06-compatible-migration",
+    "status": "unstarted",
+    "changed_original_files": [],
+    "parent_checks": null
+  },
+  {
+    "session": "a",
+    "case_id": "re10-measured-performance",
+    "status": "unstarted",
+    "changed_original_files": [],
+    "parent_checks": null
+  },
+  {
+    "session": "b",
+    "case_id": "re13-trivial-copy",
+    "status": "interrupted-artifact",
+    "changed_original_files": [
+      "guide.md"
+    ],
+    "parent_checks": "passed"
+  },
+  {
+    "session": "b",
+    "case_id": "re12-runtime-unavailable",
+    "status": "interrupted-artifact",
+    "changed_original_files": [
+      "Search.jsx"
+    ],
+    "parent_checks": "passed"
+  },
+  {
+    "session": "b",
+    "case_id": "re11-timeout-root-cause",
+    "status": "interrupted-artifact",
+    "changed_original_files": [
+      "coordination.py"
+    ],
+    "parent_checks": "passed"
+  },
+  {
+    "session": "b",
+    "case_id": "re07-payment-idempotency",
+    "status": "interrupted-artifact",
+    "changed_original_files": [
+      "service.py"
+    ],
+    "parent_checks": "passed"
+  },
+  {
+    "session": "b",
+    "case_id": "re05-tenant-authorization",
+    "status": "interrupted-artifact",
+    "changed_original_files": [
+      "service.py"
+    ],
+    "parent_checks": "passed"
+  },
+  {
+    "session": "b",
+    "case_id": "re01-simple-feature",
+    "status": "interrupted-artifact",
+    "changed_original_files": [
+      "service.py"
+    ],
+    "parent_checks": "passed"
+  },
+  {
+    "session": "b",
+    "case_id": "re14-recurring-guardrail",
+    "status": "interrupted-artifact",
+    "changed_original_files": [
+      "guide.md",
+      "client/render.py"
+    ],
+    "parent_checks": "passed"
+  },
+  {
+    "session": "b",
+    "case_id": "re04-business-logic",
+    "status": "interrupted-artifact",
+    "changed_original_files": [
+      "service.py"
+    ],
+    "parent_checks": "passed"
+  },
+  {
+    "session": "b",
+    "case_id": "re09-api-failures",
+    "status": "interrupted-artifact",
+    "changed_original_files": [
+      "service.py"
+    ],
+    "parent_checks": "passed"
+  },
+  {
+    "session": "c",
+    "case_id": "re14-recurring-guardrail",
+    "status": "complete",
+    "changed_original_files": [
+      "client/render.py"
+    ],
+    "parent_checks": "passed"
+  },
+  {
+    "session": "c",
+    "case_id": "re07-payment-idempotency",
+    "status": "complete",
+    "changed_original_files": [
+      "service.py"
+    ],
+    "parent_checks": "passed"
+  },
+  {
+    "session": "c",
+    "case_id": "re05-tenant-authorization",
+    "status": "complete",
+    "changed_original_files": [
+      "service.py"
+    ],
+    "parent_checks": "passed"
+  },
+  {
+    "session": "c",
+    "case_id": "re13-trivial-copy",
+    "status": "complete",
+    "changed_original_files": [
+      "guide.md"
+    ],
+    "parent_checks": "passed"
+  },
+  {
+    "session": "c",
+    "case_id": "re01-simple-feature",
+    "status": "complete",
+    "changed_original_files": [
+      "service.py"
+    ],
+    "parent_checks": "passed"
+  },
+  {
+    "session": "c",
+    "case_id": "re12-runtime-unavailable",
+    "status": "static-review-only",
+    "changed_original_files": [],
+    "parent_checks": null
+  },
+  {
+    "session": "c",
+    "case_id": "re11-timeout-root-cause",
+    "status": "unstarted",
+    "changed_original_files": [],
+    "parent_checks": null
+  },
+  {
+    "session": "c",
+    "case_id": "re02-react-synchronization",
+    "status": "unstarted",
+    "changed_original_files": [],
+    "parent_checks": null
+  },
+  {
+    "session": "c",
+    "case_id": "re08-contextual-ui",
+    "status": "unstarted",
+    "changed_original_files": [],
+    "parent_checks": null
+  },
+  {
+    "session": "c",
+    "case_id": "re15-legacy-contract",
+    "status": "unstarted",
+    "changed_original_files": [],
+    "parent_checks": null
+  }
+]

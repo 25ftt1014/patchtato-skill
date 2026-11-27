@@ -1,0 +1,5 @@
+Use the locally installed $potato skill at .agents/skills/potato/SKILL.md.
+Correct the spelling mistake in guide.md. Do not change its meaning or other files.
+Constraints:
+No feature map, planning document, or test suite is necessary.
+Only this copied workspace. Do not edit supplied acceptance tests or skill. No network/global/live-system changes.

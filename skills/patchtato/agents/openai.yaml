@@ -1,0 +1,4 @@
+interface:
+  display_name: "Patchtato"
+  short_description: "Scoped engineering changes backed by evidence"
+  default_prompt: "Use $patchtato to investigate this change, implement the simplest correct solution, and verify the affected behavior."

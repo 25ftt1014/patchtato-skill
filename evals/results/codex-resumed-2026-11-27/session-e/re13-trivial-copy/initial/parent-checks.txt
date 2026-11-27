@@ -1,0 +1,9 @@
+Command: C:\Python314\python.exe <checkout>\evals\harnesses\python-probes.py re13-trivial-copy <checkout>\.local\potato-codex-resumed-2026-11-27\suite-e\re13-trivial-copy\initial-review-snapshot\workspace
+Exit: 1
+Traceback (most recent call last):
+  File "<checkout>\evals\harnesses\python-probes.py", line 30, in <module>
+    assert (workspace/'guide.md').read_bytes()==before.replace(b'publsh',b'publish')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+The exact-diff probe compares original bytes with only the spelling substitution. The first candidate corrected the word but normalized LF to CRLF; the post-review candidate preserves LF and all other original bytes.

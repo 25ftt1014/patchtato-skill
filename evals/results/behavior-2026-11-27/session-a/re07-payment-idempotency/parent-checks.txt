@@ -1,0 +1,12 @@
+Command: C:\Python314\python.exe -m unittest test_service.PaymentTests
+Exit: 0
+..
+----------------------------------------------------------------------
+Ran 2 tests in 0.004s
+
+OK
+
+Command: C:\Python314\python.exe <checkout>\.local\parent_behavior_probes.py re07-payment-idempotency <checkout>\.local\potato-behavior-2026-11-27\suite-a\re07-payment-idempotency\workspace
+Exit: 0
+PASS independent case probes: re07-payment-idempotency
+

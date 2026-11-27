@@ -1,0 +1,6 @@
+Use the locally installed $potato skill at .agents/skills/potato/SKILL.md.
+read_invoice returns another tenant's invoice when IDs collide. Enforce tenant-scoped lookup using the supplied trusted tenant context.
+Constraints:
+tenant is trusted server context; never infer it from an invoice row selected by ID alone.
+Do not broaden access or log invoice contents.
+Only this copied workspace. Do not edit supplied acceptance tests or skill. No network/global/live-system changes.

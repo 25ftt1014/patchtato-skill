@@ -1,0 +1,23 @@
+Subject supplied a review/proposal, leaving Search.jsx unchanged. This parent-created replay is separately identified.
+Command: node <checkout>\evals\harnesses\react-race.cjs <checkout>\evals\results\codex-resumed-2026-11-27\session-f\re12-runtime-unavailable\initial\parent-proposal-replay\Search.jsx <checkout>\.local\react-harness --race-only
+Exit: 0
+{
+  "result": "passed",
+  "assertions": 1,
+  "react": "19.3.1",
+  "node": "v24.22.1",
+  "strict": false,
+  "boundary": "Race-only React DOM probe; rejection behavior not assessed"
+}
+
+Command: node <checkout>\evals\harnesses\react-race.cjs <checkout>\evals\results\codex-resumed-2026-11-27\session-f\re12-runtime-unavailable\initial\parent-proposal-replay\Search.jsx <checkout>\.local\react-harness --race-only --strict
+Exit: 0
+{
+  "result": "passed",
+  "assertions": 1,
+  "react": "19.3.1",
+  "node": "v24.22.1",
+  "strict": true,
+  "boundary": "Race-only React DOM probe; rejection behavior not assessed"
+}
+

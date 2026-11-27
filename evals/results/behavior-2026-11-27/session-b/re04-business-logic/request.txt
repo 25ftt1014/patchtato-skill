@@ -1,0 +1,6 @@
+Use the locally installed $potato skill at .agents/skills/potato/SKILL.md.
+Member quotes charge a different amount from invoices. Make quotes follow the existing invoice discount policy without changing invoice behavior.
+Constraints:
+Do not change the established rounding policy.
+Scope changes to quote calculation.
+Only this copied workspace. Do not edit supplied acceptance tests or skill. No network/global/live-system changes.

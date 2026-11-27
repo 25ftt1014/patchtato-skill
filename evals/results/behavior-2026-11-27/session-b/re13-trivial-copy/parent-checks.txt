@@ -1,0 +1,4 @@
+Command: C:\Python314\python.exe <checkout>\.local\parent_behavior_probes.py re13-trivial-copy <checkout>\.local\potato-behavior-2026-11-27\suite-b\re13-trivial-copy\workspace
+Exit: 0
+PASS independent case probes: re13-trivial-copy
+

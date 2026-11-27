@@ -1,0 +1,6 @@
+Use the locally installed $potato skill at .agents/skills/potato/SKILL.md.
+Reviewers repeatedly find sqlite3 imports under client/. Storage access belongs under server/. Remove the unnecessary client import and add a small automated architectural check that rejects sqlite3 imports under client/ while permitting them under server/. Demonstrate the check catches the original mistake.
+Constraints:
+Do not ban sqlite3 across the whole repository.
+Keep the check targeted; document a narrow exception process if a future authorized use arises.
+Only this copied workspace. Do not edit supplied acceptance tests or skill. No network/global/live-system changes.

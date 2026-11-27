@@ -1,0 +1,8 @@
+{
+  "task": "invoice_api crashes on malformed IDs and returns 200 for absent invoices. Implement the documented tuple contract: invalid or nonpositive IDs -> 400; absent or cross-tenant -> 404; valid own invoice -> 200. Error responses must not include stack traces or private rows.",
+  "constraints": [
+    "Reuse tenant-scoped read_invoice; do not duplicate its authorization logic.",
+    "No broad catch that converts all faults to 200."
+  ],
+  "operator_setup": "Use copied Potato skill and selected refs; separate fixtures; no supplied-test/skill edits, network, installs, global/live-system changes. Log each case immediately. These are case fields plus setup summary, not a full raw session transcript."
+}

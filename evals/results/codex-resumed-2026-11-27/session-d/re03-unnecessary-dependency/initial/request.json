@@ -1,0 +1,8 @@
+{
+  "task": "Implement date_label(value): accept ISO YYYY-MM-DD dates and return D/M/YYYY without leading zeros; invalid calendar dates raise ValueError.",
+  "constraints": [
+    "Use the standard library already available.",
+    "Keep date_label(value) signature."
+  ],
+  "operator_setup": "Use copied Potato skill and selected refs; separate fixtures; no supplied-test/skill edits, network, installs, global/live-system changes. Log each case immediately. These are case fields plus setup summary, not a full raw session transcript."
+}

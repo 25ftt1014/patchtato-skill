@@ -1,0 +1,30 @@
+--- a/service.py
++++ b/service.py
+@@ -2,4 +2,5 @@
+ 
+ from datetime import date
++from threading import Lock
+ 
+ 
+@@ -31,9 +32,18 @@
+     def __init__(self):
+         self.charges = []
++        self._receipts = {}
++        self._lock = Lock()
+ 
+     def pay(self, key, cents):
+-        receipt = {'id': len(self.charges) + 1, 'cents': cents}
+-        self.charges.append(receipt)
+-        return receipt
++        with self._lock:
++            if key in self._receipts:
++                original_cents, receipt = self._receipts[key]
++                if cents != original_cents:
++                    raise ValueError('Idempotency key reused with a different amount')
++                return receipt
++            receipt = {'id': len(self.charges) + 1, 'cents': cents}
++            self.charges.append(receipt)
++            self._receipts[key] = (cents, receipt)
++            return receipt
+ 
+ 

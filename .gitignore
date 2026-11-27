@@ -1,0 +1,13 @@
+/graft/
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+.env
+.env.*
+!.env.example
+.local/
+.test-eval-*/
+.test-validate-*/
+# Unrelated workspace asset; provenance not part of this package.
+download.svg

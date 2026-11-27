@@ -1,0 +1,5 @@
+Command: C:\Python314\python.exe <checkout>\evals\harnesses\python-probes.py re13-trivial-copy <checkout>\.local\potato-codex-resumed-2026-11-27\suite-d\re13-trivial-copy\workspace
+Exit: 0
+PASS independent case probes: re13-trivial-copy
+
+The exact-diff probe compares original bytes with only the spelling substitution. The first candidate corrected the word but normalized LF to CRLF; the post-review candidate preserves LF and all other original bytes.

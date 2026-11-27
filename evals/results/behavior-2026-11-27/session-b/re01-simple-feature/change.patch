@@ -1,0 +1,9 @@
+--- a/service.py
++++ b/service.py
+@@ -5,5 +5,5 @@
+ 
+ def slug(title):
+-    raise NotImplementedError
++    return '-'.join(title.lower().split())
+ 
+ 

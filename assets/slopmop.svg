@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="slopmop-title slopmop-desc">
+  <title id="slopmop-title">Slopmop mascot</title>
+  <desc id="slopmop-desc">A small mop with a mint grip, an ivory fringe, and a quietly determined smile.</desc>
+  <!-- Original vector artwork for Slopmop, an open-source project by Rancang. MIT; see ../LICENSE. -->
+  <g stroke="#19353b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M72 13 63 73" fill="none" stroke-width="8"/>
+    <path d="m72 13-2 14" fill="none" stroke="#39c6a2" stroke-width="4"/>
+    <path d="M48 75C38 79 32 94 27 109c-2 7 6 11 12 6 2 7 11 7 15 1 3 7 12 7 16 0 4 6 14 4 16-3 5 6 15 1 12-6-4-15-11-29-21-32Z" fill="#fff7e9"/>
+    <path d="M49 71h28l5 12H44Z" fill="#39c6a2"/>
+    <path d="M42 92q-4 9-5 17m15-2-2 10m25-11 4 10m6-24q4 8 5 17" fill="none" stroke-width="3"/>
+    <path d="M59 101q5 4 10-1" fill="none" stroke-width="3"/>
+  </g>
+  <g fill="#19353b">
+    <circle cx="55" cy="94" r="2.5"/>
+    <circle cx="72" cy="92" r="2.5"/>
+  </g>
+</svg>

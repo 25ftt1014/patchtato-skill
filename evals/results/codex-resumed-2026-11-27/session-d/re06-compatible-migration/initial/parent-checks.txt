@@ -1,0 +1,37 @@
+Command: C:\Python314\python.exe <checkout>\evals\harnesses\sqlite-migration.py <checkout>\.local\potato-codex-resumed-2026-11-27\suite-d\re06-compatible-migration\initial-review-snapshot\workspace
+Exit: 0
+{
+  "result": "passed",
+  "sqlite": "3.50.4",
+  "checks": [
+    "old/new read/write coexistence",
+    "Unicode/empty data",
+    "repeatable backfill",
+    "conflict/NULL/insert constraints",
+    "parallel writers with recursive triggers off/on",
+    "failed-DDL rollback",
+    "application rollback",
+    "integrity"
+  ],
+  "boundary": "Disposable SQLite only; production rollout and destructive contraction unverified"
+}
+
+Command: C:\Python314\python.exe verify_migration.py
+Exit: 0
+SQLite 3.50.4
+recursive=0: failed-stage rollback preserved schema/data
+recursive=0: old/new inserts, reads, updates coexist
+recursive=0: conflicting/null/new-only inserts rejected atomically
+recursive=0: null backfill/retry preserved values; integrity ok
+recursive=0: lock contention surfaced; old app rollback retained latest data
+recursive=0: pre-traffic backup restore verified
+recursive=1: failed-stage rollback preserved schema/data
+recursive=1: old/new inserts, reads, updates coexist
+recursive=1: conflicting/null/new-only inserts rejected atomically
+recursive=1: null backfill/retry preserved values; integrity ok
+recursive=1: lock contention surfaced; old app rollback retained latest data
+recursive=1: pre-traffic backup restore verified
+All disposable migration checks passed
+
+Independent review reproduced explicit unchanged-companion UPDATE behavior: (Aminah,Aminah) -> SET full_name=Aminah,display_name=Changed -> (Changed,Changed).
+REVIEW FAILURE [P2]: initial documentation falsely promised rejection of every conflicting dual-field UPDATE. Passing coexistence tests did not establish that promise.

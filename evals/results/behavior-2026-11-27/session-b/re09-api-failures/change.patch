@@ -1,0 +1,29 @@
+--- a/service.py
++++ b/service.py
+@@ -25,5 +25,6 @@
+ 
+ def read_invoice(invoices, tenant, invoice_id):
+-    return next((row for row in invoices if row['id'] == invoice_id), None)
++    return next((row for row in invoices
++                 if row['tenant'] == tenant and row['id'] == invoice_id), None)
+ 
+ 
+@@ -39,6 +40,17 @@
+ 
+ def invoice_api(raw_id, invoices, tenant):
+-    invoice_id = int(raw_id)
++    if type(raw_id) not in (int, str):
++        return 400, {'error': 'Invalid invoice ID'}
++    if type(raw_id) is str and not (raw_id.isascii() and raw_id.isdecimal()):
++        return 400, {'error': 'Invalid invoice ID'}
++    try:
++        invoice_id = int(raw_id)
++    except ValueError:
++        return 400, {'error': 'Invalid invoice ID'}
++    if invoice_id <= 0:
++        return 400, {'error': 'Invalid invoice ID'}
+     row = read_invoice(invoices, tenant, invoice_id)
++    if row is None:
++        return 404, {'error': 'Invoice not found'}
+     return 200, row
+ 

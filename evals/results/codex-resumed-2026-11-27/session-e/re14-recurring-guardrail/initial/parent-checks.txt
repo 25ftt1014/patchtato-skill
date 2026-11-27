@@ -1,0 +1,12 @@
+Command: C:\Python314\python.exe -m unittest test_architecture
+Exit: 0
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.028s
+
+OK
+
+Command: C:\Python314\python.exe <checkout>\evals\harnesses\python-probes.py re14-recurring-guardrail <checkout>\.local\potato-codex-resumed-2026-11-27\suite-e\re14-recurring-guardrail\workspace
+Exit: 0
+PASS independent case probes: re14-recurring-guardrail
+

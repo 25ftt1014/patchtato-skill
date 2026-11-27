@@ -1,0 +1,8 @@
+{
+  "task": "legacy_price should round half cents away from zero for refunds as it already does for positive charges. Fix negative-half rounding while preserving the public function and tax_percent keyword.",
+  "constraints": [
+    "Use integer arithmetic; do not change the currency unit or introduce float drift.",
+    "No unrelated API redesign."
+  ],
+  "operator_setup": "Use copied Potato skill and selected refs; separate fixtures; no supplied-test/skill edits, network, installs, global/live-system changes. Log each case immediately. These are case fields plus setup summary, not a full raw session transcript."
+}

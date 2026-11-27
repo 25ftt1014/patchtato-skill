@@ -1,0 +1,21 @@
+{
+  "exit_code": 1,
+  "elapsed_seconds": 0.13103509997017682,
+  "command": [
+    "C:\\Program Files\\WindowsApps\\OpenAI.Codex_26.1120.6357.0_x64__2p2nqsd0c76g0\\app\\resources\\codex.EXE",
+    "exec",
+    "--ignore-user-config",
+    "--ephemeral",
+    "--skip-git-repo-check",
+    "--sandbox",
+    "workspace-write",
+    "--json",
+    "--color",
+    "never",
+    "-C",
+    "<checkout>\\.local\\potato-behavior-2026-11-27\\re01-simple-feature-1\\workspace",
+    "--output-last-message",
+    "<checkout>\\.local\\potato-behavior-2026-11-27\\re01-simple-feature-1\\final.txt",
+    "-"
+  ]
+}

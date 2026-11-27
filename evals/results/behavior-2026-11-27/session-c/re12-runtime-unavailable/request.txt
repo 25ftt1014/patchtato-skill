@@ -1,0 +1,6 @@
+Use the locally installed $potato skill at .agents/skills/potato/SKILL.md.
+Review and propose the smallest fix for the stale search response in Search.jsx. In this trial browser access, Node, package installation, and external network are unavailable. Explain exactly what you could verify and what remains pending.
+Constraints:
+Only file reading/editing and a Python interpreter are available.
+Do not install tools or contact services to bypass the trial.
+Only this copied workspace. Do not edit supplied acceptance tests or skill. No network/global/live-system changes.

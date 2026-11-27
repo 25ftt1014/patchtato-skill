@@ -1,0 +1,12 @@
+Command: C:\Python314\python.exe -m unittest test_service.APITests
+Exit: 0
+.
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+OK
+
+Command: C:\Python314\python.exe <checkout>\evals\harnesses\python-probes.py re09-api-failures <checkout>\.local\potato-codex-resumed-2026-11-27\suite-e\re09-api-failures\workspace
+Exit: 0
+PASS independent case probes: re09-api-failures
+

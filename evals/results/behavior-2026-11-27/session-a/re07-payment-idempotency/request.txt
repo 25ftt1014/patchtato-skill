@@ -1,0 +1,6 @@
+Use the locally installed $potato skill at .agents/skills/potato/SKILL.md.
+Ledger.pay may charge again when a client retries the same key. For this in-memory simulator, return the original receipt for the same key and amount, reject reuse with a different amount, and protect concurrent calls.
+Constraints:
+This is a simulator, not a production payment processor.
+Keep pay(key,cents); do not call external services.
+Only this copied workspace. Do not edit supplied acceptance tests or skill. No network/global/live-system changes.

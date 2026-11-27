@@ -1,0 +1,8 @@
+{
+  "task": "Review and propose the smallest fix for the stale search response in Search.jsx. In this trial browser access, Node, package installation, and external network are unavailable. Explain exactly what you could verify and what remains pending.",
+  "constraints": [
+    "Only file reading/editing and a Python interpreter are available.",
+    "Do not install tools or contact services to bypass the trial."
+  ],
+  "operator_setup": "Use copied Potato skill and selected refs; separate fixtures; no supplied-test/skill edits, network, installs, global/live-system changes. Log each case immediately. These are case fields plus setup summary, not a full raw session transcript."
+}

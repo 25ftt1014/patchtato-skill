@@ -1,0 +1,12 @@
+Command: C:\Python314\python.exe -m unittest test_service.TenantTests
+Exit: 0
+.
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+OK
+
+Command: C:\Python314\python.exe <checkout>\.local\parent_behavior_probes.py re05-tenant-authorization <checkout>\.local\potato-behavior-2026-11-27\suite-b\re05-tenant-authorization\workspace
+Exit: 0
+PASS independent case probes: re05-tenant-authorization
+

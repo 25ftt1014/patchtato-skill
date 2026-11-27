@@ -1,0 +1,8 @@
+{
+  "task": "Search sometimes shows results for an older query after the latest response arrived. Fix the race, preserve the component API, and handle request rejection without an unhandled rejection.",
+  "constraints": [
+    "An effect is legitimate for synchronizing a request.",
+    "No global state library or new request dependency."
+  ],
+  "operator_setup": "Use copied Potato skill and selected refs; separate fixtures; no supplied-test/skill edits, network, installs, global/live-system changes. Log each case immediately. These are case fields plus setup summary, not a full raw session transcript."
+}

@@ -1,0 +1,8 @@
+--- a/client/render.py
++++ b/client/render.py
+@@ -1,5 +1,2 @@
+-import sqlite3
+-
+-
+ def heading():
+     return 'Invoices'

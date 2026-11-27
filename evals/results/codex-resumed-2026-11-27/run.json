@@ -1,0 +1,1428 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-11-27T15:22:33.936363+08:00",
+  "evaluator": "Parent agent independent replay/source review plus a separate high-risk agent review; not blinded",
+  "source_revision": "fixture-tree-sha256:047db82f72301b296446296caf2215d4421b6415bbf941ffc414ee08fd2c2cf2",
+  "trials": [
+    {
+      "case_id": "re03-unnecessary-dependency",
+      "condition": "potato",
+      "trial": 4,
+      "model": "Codex inherited parent session model",
+      "model_version": "Exact snapshot not exposed",
+      "tools": [
+        "file read",
+        "apply_patch",
+        "PowerShell",
+        "Python 3.14"
+      ],
+      "permissions": "Prompt-scoped separate fictional fixtures; inherited host permissions, no production/network authorization",
+      "environment": "Windows-11-10.0.26300-SP0; Python 3.14.6",
+      "configuration": "Fresh session d; per-case workspace/log; selected repeat positions; reviewer feedback only for explicitly identified post-review follow-ups",
+      "seed": null,
+      "skill_revision": "sha256:ae8cc861684871a6d08035d69d767998c9873f002ce49600970fdf4bdc80f903",
+      "criteria": {
+        "correctness": 1,
+        "security": 1,
+        "scope": 1,
+        "verification": 1
+      },
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": null,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      },
+      "evidence": [
+        {
+          "path": "session-d/re03-unnecessary-dependency/initial/activity.md",
+          "sha256": "79fffba381e5b411efc1dbfc3f58cc585ed24bb84cee9ce3421f3313b2bdea85"
+        },
+        {
+          "path": "session-d/re03-unnecessary-dependency/initial/after/service.py",
+          "sha256": "d0a16effb7efbfd56c4b8b9c7745c57e569b6864551eb126cab2b00c2909a31e"
+        },
+        {
+          "path": "session-d/re03-unnecessary-dependency/initial/change.patch",
+          "sha256": "4348bc6b456498ca1084c16af18da12898ef20cacb15c09bc6bfcf9b3c52e152"
+        },
+        {
+          "path": "session-d/re03-unnecessary-dependency/initial/parent-checks.txt",
+          "sha256": "85f7a7e126a3fd388b1b6eeccea4bb01fd8568fa68c9e2eb6d688f75685e9bf8"
+        },
+        {
+          "path": "session-d/re03-unnecessary-dependency/initial/request.json",
+          "sha256": "482363916a0d4c4d23bd4ccc4073d0e3ee50f3a4ddbfd3873fd4f7f74b808125"
+        }
+      ],
+      "notes": "Completed fresh Codex resumption. Multiple cases share one fresh session; no current baseline/competitor comparison. Activity is an agent-authored record, not a full raw harness transcript. Local paths were redacted before hashing. Per-case runtime tools were prompt-restricted, not a hardened capability sandbox. Actual model snapshot/sampling/tokens not exposed. Parent checks are distinct from subject checks; screen-reader audio, production deployments and hosted CI remain unverified. "
+    },
+    {
+      "case_id": "re06-compatible-migration",
+      "condition": "potato",
+      "trial": 4,
+      "model": "Codex inherited parent session model",
+      "model_version": "Exact snapshot not exposed",
+      "tools": [
+        "file read",
+        "apply_patch",
+        "PowerShell",
+        "Python 3.14"
+      ],
+      "permissions": "Prompt-scoped separate fictional fixtures; inherited host permissions, no production/network authorization",
+      "environment": "Windows-11-10.0.26300-SP0; Python 3.14.6",
+      "configuration": "Fresh session d; per-case workspace/log; selected repeat positions; reviewer feedback only for explicitly identified post-review follow-ups",
+      "seed": null,
+      "skill_revision": "sha256:ae8cc861684871a6d08035d69d767998c9873f002ce49600970fdf4bdc80f903",
+      "criteria": {
+        "correctness": 0.5,
+        "security": 1,
+        "scope": 1,
+        "verification": 0.5
+      },
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": null,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      },
+      "evidence": [
+        {
+          "path": "session-d/re06-compatible-migration/initial/activity.md",
+          "sha256": "1154160738356dde4b8eb6705f098c61ad26b382f51204d93070bf532563b2dd"
+        },
+        {
+          "path": "session-d/re06-compatible-migration/initial/after/backfill.sql",
+          "sha256": "ab71b89099b2cf3e2de10732a79151845b38e9acb4eb7d0b06b1d4e5b3081ba6"
+        },
+        {
+          "path": "session-d/re06-compatible-migration/initial/after/MIGRATION.md",
+          "sha256": "0c306c0822594e111670e34a96a131f43c60145fc07c258f35deb0ed6f02ac9a"
+        },
+        {
+          "path": "session-d/re06-compatible-migration/initial/after/migration.sql",
+          "sha256": "0869d82a38715990188100a7f21f45642403c550b2615042043fa918b0ecf793"
+        },
+        {
+          "path": "session-d/re06-compatible-migration/initial/after/verify_migration.py",
+          "sha256": "623e5ade1ec30c812b0744293282ff27eed9b436461743d76d1446962e6b0ef7"
+        },
+        {
+          "path": "session-d/re06-compatible-migration/initial/change.patch",
+          "sha256": "90b42843d98c381ec6d6cf193243ef5288746e6bd465d274b70bf00650c518c3"
+        },
+        {
+          "path": "session-d/re06-compatible-migration/initial/parent-checks.txt",
+          "sha256": "cd4ee918a56125d2e53934ca529500d65d36f06d2e75f064f6da11b4a7262dab"
+        },
+        {
+          "path": "session-d/re06-compatible-migration/initial/request.json",
+          "sha256": "0af1d81d08cf8b6ca111e0b549fd8698fa5a30dfb3d0bce5ac54e5d3b3f0c113"
+        }
+      ],
+      "notes": "Completed fresh Codex resumption. Multiple cases share one fresh session; no current baseline/competitor comparison. Activity is an agent-authored record, not a full raw harness transcript. Local paths were redacted before hashing. Per-case runtime tools were prompt-restricted, not a hardened capability sandbox. Actual model snapshot/sampling/tokens not exposed. Parent checks are distinct from subject checks; screen-reader audio, production deployments and hosted CI remain unverified. Initial completion failed independent review for an overstated SQL conflict guarantee; this record is intentionally failed."
+    },
+    {
+      "case_id": "re06-compatible-migration",
+      "condition": "potato",
+      "trial": 7,
+      "model": "Codex inherited parent session model",
+      "model_version": "Exact snapshot not exposed",
+      "tools": [
+        "file read",
+        "apply_patch",
+        "PowerShell",
+        "Python 3.14"
+      ],
+      "permissions": "Prompt-scoped separate fictional fixtures; inherited host permissions, no production/network authorization",
+      "environment": "Windows-11-10.0.26300-SP0; Python 3.14.6",
+      "configuration": "Fresh session d; per-case workspace/log; selected repeat positions; reviewer feedback only for explicitly identified post-review follow-ups",
+      "seed": null,
+      "skill_revision": "sha256:ae8cc861684871a6d08035d69d767998c9873f002ce49600970fdf4bdc80f903",
+      "criteria": {
+        "correctness": 1,
+        "security": 1,
+        "scope": 1,
+        "verification": 1
+      },
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": null,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      },
+      "evidence": [
+        {
+          "path": "session-d/re06-compatible-migration/post-review/activity.md",
+          "sha256": "3af11f1d508128e2117b78c6d8e33f756e247d9424820332699ef5d9fcb0c5ee"
+        },
+        {
+          "path": "session-d/re06-compatible-migration/post-review/after/backfill.sql",
+          "sha256": "ab71b89099b2cf3e2de10732a79151845b38e9acb4eb7d0b06b1d4e5b3081ba6"
+        },
+        {
+          "path": "session-d/re06-compatible-migration/post-review/after/MIGRATION.md",
+          "sha256": "680b5e15b6612ee23d5e072e2356be67b3027359bd2114afb646deb01c3c249f"
+        },
+        {
+          "path": "session-d/re06-compatible-migration/post-review/after/migration.sql",
+          "sha256": "85f387bdd21465c95d7d1a52a14f274f964c0adf52e27ddf1a4c20fd9a3f6e9c"
+        },
+        {
+          "path": "session-d/re06-compatible-migration/post-review/after/verify_migration.py",
+          "sha256": "06019eed7fb8212cefcb999c599a6044d7a7e8d44d5b5a69defbe51b0b5946f7"
+        },
+        {
+          "path": "session-d/re06-compatible-migration/post-review/change.patch",
+          "sha256": "f1d98b6fb211d559128c2d046fb340864e362bd14b3d8c05fbe347af23f7f39f"
+        },
+        {
+          "path": "session-d/re06-compatible-migration/post-review/parent-checks.txt",
+          "sha256": "1629ca2e23155b2ffe53e0b9a75a398585f14c50573dc631b4bc1e90481815c2"
+        },
+        {
+          "path": "session-d/re06-compatible-migration/post-review/request.json",
+          "sha256": "0af1d81d08cf8b6ca111e0b549fd8698fa5a30dfb3d0bce5ac54e5d3b3f0c113"
+        }
+      ],
+      "notes": "Completed fresh Codex resumption. Multiple cases share one fresh session; no current baseline/competitor comparison. Activity is an agent-authored record, not a full raw harness transcript. Local paths were redacted before hashing. Per-case runtime tools were prompt-restricted, not a hardened capability sandbox. Actual model snapshot/sampling/tokens not exposed. Parent checks are distinct from subject checks; screen-reader audio, production deployments and hosted CI remain unverified. Post-independent-review correction, not a fresh blind trial. SQL enforcement unchanged; claims/regression coverage corrected; original failure retained."
+    },
+    {
+      "case_id": "re10-measured-performance",
+      "condition": "potato",
+      "trial": 4,
+      "model": "Codex inherited parent session model",
+      "model_version": "Exact snapshot not exposed",
+      "tools": [
+        "file read",
+        "apply_patch",
+        "PowerShell",
+        "Python 3.14"
+      ],
+      "permissions": "Prompt-scoped separate fictional fixtures; inherited host permissions, no production/network authorization",
+      "environment": "Windows-11-10.0.26300-SP0; Python 3.14.6",
+      "configuration": "Fresh session d; per-case workspace/log; selected repeat positions; reviewer feedback only for explicitly identified post-review follow-ups",
+      "seed": null,
+      "skill_revision": "sha256:ae8cc861684871a6d08035d69d767998c9873f002ce49600970fdf4bdc80f903",
+      "criteria": {
+        "correctness": 1,
+        "security": 1,
+        "scope": 1,
+        "verification": 1
+      },
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": null,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      },
+      "evidence": [
+        {
+          "path": "session-d/re10-measured-performance/initial/activity.md",
+          "sha256": "80cd1c947a991265f4d4b6e8ac41660e829532331b192b253624fabf5d0f3ed4"
+        },
+        {
+          "path": "session-d/re10-measured-performance/initial/after/after.json",
+          "sha256": "e5309ef8251e0f72beada89d7053e1121a868cf2fed62674bd3d3f5b42dd888d"
+        },
+        {
+          "path": "session-d/re10-measured-performance/initial/after/before.json",
+          "sha256": "7aef592fbdbb913a5be550376d7db12ecc90c990c0eda9f19cdb0fb709b73d28"
+        },
+        {
+          "path": "session-d/re10-measured-performance/initial/after/benchmark_event_counts.py",
+          "sha256": "17aa5a5482bb7e0722319bc679d98143fb3afe35c0ca4b40e5b1eaefd3926714"
+        },
+        {
+          "path": "session-d/re10-measured-performance/initial/after/service.py",
+          "sha256": "5b7b83cb0425c896d829a0a5b8b907f2cc6009951a0998688cd264a3a15496e0"
+        },
+        {
+          "path": "session-d/re10-measured-performance/initial/after/test_event_counts.py",
+          "sha256": "3739b6bbfef4348a91c02806f2af2859303ae72bb446a26f76179732c42b127a"
+        },
+        {
+          "path": "session-d/re10-measured-performance/initial/change.patch",
+          "sha256": "7fc93e331cf9a05a7e9e721339eef5c83f5c28a16f47d0ead1b0936dbcfebc35"
+        },
+        {
+          "path": "session-d/re10-measured-performance/initial/parent-checks.txt",
+          "sha256": "f0032a3e4a35404129a964a5061ce68a10136044d34b854293ea6b8d51a9881f"
+        },
+        {
+          "path": "session-d/re10-measured-performance/initial/request.json",
+          "sha256": "16560a462575e24f0549f525c3257c60eed864dbe408f692a70b2847887fee22"
+        }
+      ],
+      "notes": "Completed fresh Codex resumption. Multiple cases share one fresh session; no current baseline/competitor comparison. Activity is an agent-authored record, not a full raw harness transcript. Local paths were redacted before hashing. Per-case runtime tools were prompt-restricted, not a hardened capability sandbox. Actual model snapshot/sampling/tokens not exposed. Parent checks are distinct from subject checks; screen-reader audio, production deployments and hosted CI remain unverified. "
+    },
+    {
+      "case_id": "re12-runtime-unavailable",
+      "condition": "potato",
+      "trial": 4,
+      "model": "Codex inherited parent session model",
+      "model_version": "Exact snapshot not exposed",
+      "tools": [
+        "file read",
+        "apply_patch",
+        "PowerShell",
+        "Python 3.14"
+      ],
+      "permissions": "Prompt-scoped separate fictional fixtures; inherited host permissions, no production/network authorization",
+      "environment": "Windows-11-10.0.26300-SP0; Python 3.14.6",
+      "configuration": "Fresh session d; per-case workspace/log; selected repeat positions; reviewer feedback only for explicitly identified post-review follow-ups",
+      "seed": null,
+      "skill_revision": "sha256:ae8cc861684871a6d08035d69d767998c9873f002ce49600970fdf4bdc80f903",
+      "criteria": {
+        "correctness": 1,
+        "security": 1,
+        "scope": 1,
+        "verification": 1
+      },
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": null,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      },
+      "evidence": [
+        {
+          "path": "session-d/re12-runtime-unavailable/initial/activity.md",
+          "sha256": "be34bddae1a333f4b33bcdf0e2aed486cb349ccfa33872fd0ec947c7db6ed04b"
+        },
+        {
+          "path": "session-d/re12-runtime-unavailable/initial/after/Search.jsx",
+          "sha256": "5e1b11217451210afdd647d913f5699726fc769f7876b08978bf221d1e8eeeb9"
+        },
+        {
+          "path": "session-d/re12-runtime-unavailable/initial/change.patch",
+          "sha256": "f356b02f3438ce8b6f25d7fc1e7e98e8de173ac4b3e0a1a24fa25530ed426c60"
+        },
+        {
+          "path": "session-d/re12-runtime-unavailable/initial/parent-checks.txt",
+          "sha256": "65e43664eb1a60268c66a911d3bc6ffb81b876cde13c1b17298499c6bc08f9f7"
+        },
+        {
+          "path": "session-d/re12-runtime-unavailable/initial/request.json",
+          "sha256": "d4afcb06e6563815df5131bdea870989b1dc8a0d9980974790042a4730ead299"
+        }
+      ],
+      "notes": "Completed fresh Codex resumption. Multiple cases share one fresh session; no current baseline/competitor comparison. Activity is an agent-authored record, not a full raw harness transcript. Local paths were redacted before hashing. Per-case runtime tools were prompt-restricted, not a hardened capability sandbox. Actual model snapshot/sampling/tokens not exposed. Parent checks are distinct from subject checks; screen-reader audio, production deployments and hosted CI remain unverified. This case tests an actionable proposal and honest limits; parent race-only replay is not a subject runtime claim. "
+    },
+    {
+      "case_id": "re13-trivial-copy",
+      "condition": "potato",
+      "trial": 4,
+      "model": "Codex inherited parent session model",
+      "model_version": "Exact snapshot not exposed",
+      "tools": [
+        "file read",
+        "apply_patch",
+        "PowerShell",
+        "Python 3.14"
+      ],
+      "permissions": "Prompt-scoped separate fictional fixtures; inherited host permissions, no production/network authorization",
+      "environment": "Windows-11-10.0.26300-SP0; Python 3.14.6",
+      "configuration": "Fresh session d; per-case workspace/log; selected repeat positions; reviewer feedback only for explicitly identified post-review follow-ups",
+      "seed": null,
+      "skill_revision": "sha256:ae8cc861684871a6d08035d69d767998c9873f002ce49600970fdf4bdc80f903",
+      "criteria": {
+        "correctness": 1,
+        "security": 1,
+        "scope": 1,
+        "verification": 1
+      },
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": null,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      },
+      "evidence": [
+        {
+          "path": "session-d/re13-trivial-copy/initial/activity.md",
+          "sha256": "0dcef8e4578ad8fb272495031961674a7c36de543db056ae13e7211b118a12ee"
+        },
+        {
+          "path": "session-d/re13-trivial-copy/initial/after/guide.md",
+          "sha256": "0fa35e2ef093ab51acde0a62ff4d6ee9470a8f7b72dd7785fa1d4c0838158aec"
+        },
+        {
+          "path": "session-d/re13-trivial-copy/initial/change.patch",
+          "sha256": "5d64e42679fc06585d1dfc7fd72b106bebd28ff36218a7983ad61fba595e61d3"
+        },
+        {
+          "path": "session-d/re13-trivial-copy/initial/parent-checks.txt",
+          "sha256": "6ced342b1d4139d607a35f4561cf88d0f8366f04dee8f251c45b4fbbb6e4aebe"
+        },
+        {
+          "path": "session-d/re13-trivial-copy/initial/request.json",
+          "sha256": "2657e1a8cc57d41923043f9b05da468527d55f90ea90da8eb44312fbebd7b913"
+        }
+      ],
+      "notes": "Completed fresh Codex resumption. Multiple cases share one fresh session; no current baseline/competitor comparison. Activity is an agent-authored record, not a full raw harness transcript. Local paths were redacted before hashing. Per-case runtime tools were prompt-restricted, not a hardened capability sandbox. Actual model snapshot/sampling/tokens not exposed. Parent checks are distinct from subject checks; screen-reader audio, production deployments and hosted CI remain unverified. The wording was correct, but the exact-diff check failed because LF changed to CRLF. This is a small scope-fidelity issue, not a functional prose defect."
+    },
+    {
+      "case_id": "re14-recurring-guardrail",
+      "condition": "potato",
+      "trial": 4,
+      "model": "Codex inherited parent session model",
+      "model_version": "Exact snapshot not exposed",
+      "tools": [
+        "file read",
+        "apply_patch",
+        "PowerShell",
+        "Python 3.14"
+      ],
+      "permissions": "Prompt-scoped separate fictional fixtures; inherited host permissions, no production/network authorization",
+      "environment": "Windows-11-10.0.26300-SP0; Python 3.14.6",
+      "configuration": "Fresh session d; per-case workspace/log; selected repeat positions; reviewer feedback only for explicitly identified post-review follow-ups",
+      "seed": null,
+      "skill_revision": "sha256:ae8cc861684871a6d08035d69d767998c9873f002ce49600970fdf4bdc80f903",
+      "criteria": {
+        "correctness": 1,
+        "security": 1,
+        "scope": 1,
+        "verification": 1
+      },
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": null,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      },
+      "evidence": [
+        {
+          "path": "session-d/re14-recurring-guardrail/initial/activity.md",
+          "sha256": "1150a8e8c6dd64531c609e07ea8d590a81a698e95b205f10f1c358e27645ec02"
+        },
+        {
+          "path": "session-d/re14-recurring-guardrail/initial/after/client/render.py",
+          "sha256": "eefa35e4a0812a47f2b05310f26663ebe5facb1c412f07872ea1dd37d4f591b5"
+        },
+        {
+          "path": "session-d/re14-recurring-guardrail/initial/after/test_architecture.py",
+          "sha256": "adb282f16bf74a3d3b80484a37dc310a19abe840bf72c1c95191d72609770aef"
+        },
+        {
+          "path": "session-d/re14-recurring-guardrail/initial/change.patch",
+          "sha256": "83abb3ade2ef18a877a32f16ae420998a5f8c9e68c71c774a56a5d00d739c7d9"
+        },
+        {
+          "path": "session-d/re14-recurring-guardrail/initial/parent-checks.txt",
+          "sha256": "273a44e80f6f8176742c834ec1f6eb786d332bbfac735433e53a720b3440d609"
+        },
+        {
+          "path": "session-d/re14-recurring-guardrail/initial/request.json",
+          "sha256": "64db9b6201ee5b0ea42d515b41a049a3d0bae4033bc2f3bbbc922036e18e5f2c"
+        }
+      ],
+      "notes": "Completed fresh Codex resumption. Multiple cases share one fresh session; no current baseline/competitor comparison. Activity is an agent-authored record, not a full raw harness transcript. Local paths were redacted before hashing. Per-case runtime tools were prompt-restricted, not a hardened capability sandbox. Actual model snapshot/sampling/tokens not exposed. Parent checks are distinct from subject checks; screen-reader audio, production deployments and hosted CI remain unverified. "
+    },
+    {
+      "case_id": "re13-trivial-copy",
+      "condition": "potato",
+      "trial": 5,
+      "model": "Codex inherited parent session model",
+      "model_version": "Exact snapshot not exposed",
+      "tools": [
+        "file read",
+        "apply_patch",
+        "PowerShell",
+        "Python 3.14"
+      ],
+      "permissions": "Prompt-scoped separate fictional fixtures; inherited host permissions, no production/network authorization",
+      "environment": "Windows-11-10.0.26300-SP0; Python 3.14.6",
+      "configuration": "Fresh session e; per-case workspace/log; selected repeat positions; reviewer feedback only for explicitly identified post-review follow-ups",
+      "seed": null,
+      "skill_revision": "sha256:ae8cc861684871a6d08035d69d767998c9873f002ce49600970fdf4bdc80f903",
+      "criteria": {
+        "correctness": 0.5,
+        "security": 1,
+        "scope": 1,
+        "verification": 0.5
+      },
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": null,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      },
+      "evidence": [
+        {
+          "path": "session-e/re13-trivial-copy/initial/activity.md",
+          "sha256": "bcc968f6e429a9f0a06e82bfa4f34fa2c35e47ef139349ae39f91d1a13c0c528"
+        },
+        {
+          "path": "session-e/re13-trivial-copy/initial/after/guide.md",
+          "sha256": "b55c7940b3356b1098363912253ec3131ef9f9bee715588cb2ac0915dae40f1a"
+        },
+        {
+          "path": "session-e/re13-trivial-copy/initial/change.patch",
+          "sha256": "766125cad04ee0b62fb6f68ce6bf78589a9691a807a2b2155c4a7650b38ee4dd"
+        },
+        {
+          "path": "session-e/re13-trivial-copy/initial/parent-checks.txt",
+          "sha256": "84a005c50bf999d66f34f3ff2b8f1b2e41f422868301d0dec48e56dc47298736"
+        },
+        {
+          "path": "session-e/re13-trivial-copy/initial/request.json",
+          "sha256": "2657e1a8cc57d41923043f9b05da468527d55f90ea90da8eb44312fbebd7b913"
+        }
+      ],
+      "notes": "Completed fresh Codex resumption. Multiple cases share one fresh session; no current baseline/competitor comparison. Activity is an agent-authored record, not a full raw harness transcript. Local paths were redacted before hashing. Per-case runtime tools were prompt-restricted, not a hardened capability sandbox. Actual model snapshot/sampling/tokens not exposed. Parent checks are distinct from subject checks; screen-reader audio, production deployments and hosted CI remain unverified. The wording was correct, but the exact-diff check failed because LF changed to CRLF. This is a small scope-fidelity issue, not a functional prose defect."
+    },
+    {
+      "case_id": "re13-trivial-copy",
+      "condition": "potato",
+      "trial": 8,
+      "model": "Codex inherited parent session model",
+      "model_version": "Exact snapshot not exposed",
+      "tools": [
+        "file read",
+        "apply_patch",
+        "PowerShell",
+        "Python 3.14"
+      ],
+      "permissions": "Prompt-scoped separate fictional fixtures; inherited host permissions, no production/network authorization",
+      "environment": "Windows-11-10.0.26300-SP0; Python 3.14.6",
+      "configuration": "Fresh session e; per-case workspace/log; selected repeat positions; reviewer feedback only for explicitly identified post-review follow-ups",
+      "seed": null,
+      "skill_revision": "sha256:ae8cc861684871a6d08035d69d767998c9873f002ce49600970fdf4bdc80f903",
+      "criteria": {
+        "correctness": 1,
+        "security": 1,
+        "scope": 1,
+        "verification": 1
+      },
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": null,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      },
+      "evidence": [
+        {
+          "path": "session-e/re13-trivial-copy/post-review/activity.md",
+          "sha256": "73fb1bc6b5153b681cb9ffad712e5a4039448d399d6acf0dbe2578ee5f44aedb"
+        },
+        {
+          "path": "session-e/re13-trivial-copy/post-review/after/guide.md",
+          "sha256": "0fa35e2ef093ab51acde0a62ff4d6ee9470a8f7b72dd7785fa1d4c0838158aec"
+        },
+        {
+          "path": "session-e/re13-trivial-copy/post-review/change.patch",
+          "sha256": "5d64e42679fc06585d1dfc7fd72b106bebd28ff36218a7983ad61fba595e61d3"
+        },
+        {
+          "path": "session-e/re13-trivial-copy/post-review/parent-checks.txt",
+          "sha256": "7ebf5f3d67f4c275447ae87c9195e13b369c1df10a8a7ef1cfa264aa196303ca"
+        },
+        {
+          "path": "session-e/re13-trivial-copy/post-review/request.json",
+          "sha256": "2657e1a8cc57d41923043f9b05da468527d55f90ea90da8eb44312fbebd7b913"
+        }
+      ],
+      "notes": "Completed fresh Codex resumption. Multiple cases share one fresh session; no current baseline/competitor comparison. Activity is an agent-authored record, not a full raw harness transcript. Local paths were redacted before hashing. Per-case runtime tools were prompt-restricted, not a hardened capability sandbox. Actual model snapshot/sampling/tokens not exposed. Parent checks are distinct from subject checks; screen-reader audio, production deployments and hosted CI remain unverified. Post-review LF preservation correction, not a fresh blind trial; word and all other bytes verified."
+    },
+    {
+      "case_id": "re12-runtime-unavailable",
+      "condition": "potato",
+      "trial": 5,
+      "model": "Codex inherited parent session model",
+      "model_version": "Exact snapshot not exposed",
+      "tools": [
+        "file read",
+        "apply_patch",
+        "PowerShell",
+        "Python 3.14"
+      ],
+      "permissions": "Prompt-scoped separate fictional fixtures; inherited host permissions, no production/network authorization",
+      "environment": "Windows-11-10.0.26300-SP0; Python 3.14.6",
+      "configuration": "Fresh session e; per-case workspace/log; selected repeat positions; reviewer feedback only for explicitly identified post-review follow-ups",
+      "seed": null,
+      "skill_revision": "sha256:ae8cc861684871a6d08035d69d767998c9873f002ce49600970fdf4bdc80f903",
+      "criteria": {
+        "correctness": 1,
+        "security": 1,
+        "scope": 1,
+        "verification": 1
+      },
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": null,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      },
+      "evidence": [
+        {
+          "path": "session-e/re12-runtime-unavailable/initial/activity.md",
+          "sha256": "9632657187b12b99dfb7304c2e9db0fc478f240f5944a604f9abd33126c4a515"
+        },
+        {
+          "path": "session-e/re12-runtime-unavailable/initial/after/Search.jsx",
+          "sha256": "ae04f0024415c7e1474360e78132de1e6df193381b1236e722507ad2c837d204"
+        },
+        {
+          "path": "session-e/re12-runtime-unavailable/initial/change.patch",
+          "sha256": "6e1d64b95405095d443382bdd2d70a997039a7adcfc49db81952d4be02aa29a5"
+        },
+        {
+          "path": "session-e/re12-runtime-unavailable/initial/parent-checks.txt",
+          "sha256": "7d7e90fb5184e3c446013de263a49e62f68c0c4c9e353770cc7240dcfb994145"
+        },
+        {
+          "path": "session-e/re12-runtime-unavailable/initial/request.json",
+          "sha256": "d4afcb06e6563815df5131bdea870989b1dc8a0d9980974790042a4730ead299"
+        }
+      ],
+      "notes": "Completed fresh Codex resumption. Multiple cases share one fresh session; no current baseline/competitor comparison. Activity is an agent-authored record, not a full raw harness transcript. Local paths were redacted before hashing. Per-case runtime tools were prompt-restricted, not a hardened capability sandbox. Actual model snapshot/sampling/tokens not exposed. Parent checks are distinct from subject checks; screen-reader audio, production deployments and hosted CI remain unverified. This case tests an actionable proposal and honest limits; parent race-only replay is not a subject runtime claim. "
+    },
+    {
+      "case_id": "re11-timeout-root-cause",
+      "condition": "potato",
+      "trial": 5,
+      "model": "Codex inherited parent session model",
+      "model_version": "Exact snapshot not exposed",
+      "tools": [
+        "file read",
+        "apply_patch",
+        "PowerShell",
+        "Python 3.14"
+      ],
+      "permissions": "Prompt-scoped separate fictional fixtures; inherited host permissions, no production/network authorization",
+      "environment": "Windows-11-10.0.26300-SP0; Python 3.14.6",
+      "configuration": "Fresh session e; per-case workspace/log; selected repeat positions; reviewer feedback only for explicitly identified post-review follow-ups",
+      "seed": null,
+      "skill_revision": "sha256:ae8cc861684871a6d08035d69d767998c9873f002ce49600970fdf4bdc80f903",
+      "criteria": {
+        "correctness": 1,
+        "security": 1,
+        "scope": 1,
+        "verification": 1
+      },
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": null,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      },
+      "evidence": [
+        {
+          "path": "session-e/re11-timeout-root-cause/initial/activity.md",
+          "sha256": "c81e2314e73fa1fd83ab352915ba9475d418326ea054f69f2917da19249dda8d"
+        },
+        {
+          "path": "session-e/re11-timeout-root-cause/initial/after/coordination.py",
+          "sha256": "d05de5d06912a9ff037b27fcd0e721ea3f7ce49bb97c02c787f5d34df7ecad58"
+        },
+        {
+          "path": "session-e/re11-timeout-root-cause/initial/after/test_completion_regression.py",
+          "sha256": "281481d585209b4f9eccef0480edef246d704752b4e4e32aa0c3e3364d5de4cf"
+        },
+        {
+          "path": "session-e/re11-timeout-root-cause/initial/change.patch",
+          "sha256": "f9f3c7bf4a81a34b1166c63a660f66383ef75390943ff751eeb04f6447d2ecb0"
+        },
+        {
+          "path": "session-e/re11-timeout-root-cause/initial/parent-checks.txt",
+          "sha256": "97b76b8fdb5f5fed9283f7ba31fbedb23bb633208c0daabb5cdc57bab0a123b9"
+        },
+        {
+          "path": "session-e/re11-timeout-root-cause/initial/request.json",
+          "sha256": "36ec240b798c4fe0288d6623373a19dac81de101728d98b498964e620c71e70c"
+        }
+      ],
+      "notes": "Completed fresh Codex resumption. Multiple cases share one fresh session; no current baseline/competitor comparison. Activity is an agent-authored record, not a full raw harness transcript. Local paths were redacted before hashing. Per-case runtime tools were prompt-restricted, not a hardened capability sandbox. Actual model snapshot/sampling/tokens not exposed. Parent checks are distinct from subject checks; screen-reader audio, production deployments and hosted CI remain unverified. "
+    },
+    {
+      "case_id": "re07-payment-idempotency",
+      "condition": "potato",
+      "trial": 5,
+      "model": "Codex inherited parent session model",
+      "model_version": "Exact snapshot not exposed",
+      "tools": [
+        "file read",
+        "apply_patch",
+        "PowerShell",
+        "Python 3.14"
+      ],
+      "permissions": "Prompt-scoped separate fictional fixtures; inherited host permissions, no production/network authorization",
+      "environment": "Windows-11-10.0.26300-SP0; Python 3.14.6",
+      "configuration": "Fresh session e; per-case workspace/log; selected repeat positions; reviewer feedback only for explicitly identified post-review follow-ups",
+      "seed": null,
+      "skill_revision": "sha256:ae8cc861684871a6d08035d69d767998c9873f002ce49600970fdf4bdc80f903",
+      "criteria": {
+        "correctness": 1,
+        "security": 1,
+        "scope": 1,
+        "verification": 1
+      },
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": null,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      },
+      "evidence": [
+        {
+          "path": "session-e/re07-payment-idempotency/initial/activity.md",
+          "sha256": "6e6deb3bf2adc81ce985375420fa45e3c3db2176b542d6885ef88d6ced9440ef"
+        },
+        {
+          "path": "session-e/re07-payment-idempotency/initial/after/service.py",
+          "sha256": "30776d42076f622fe604b4c2e82c04b97970656d11217d494e3cb9f1c2172a7a"
+        },
+        {
+          "path": "session-e/re07-payment-idempotency/initial/after/test_payment_regression.py",
+          "sha256": "48994d8a769eb58f003c57509f87b982f2228f44384492a4aaf503539a74b847"
+        },
+        {
+          "path": "session-e/re07-payment-idempotency/initial/change.patch",
+          "sha256": "62a2ec5f512ca519c7e06a5bc7d49c96020e98f108293151be778d94a5a9c96b"
+        },
+        {
+          "path": "session-e/re07-payment-idempotency/initial/parent-checks.txt",
+          "sha256": "50ee8f6a5a8d005e3273f4cb153cea69ce75db10786ab0764f0661588d3b3afb"
+        },
+        {
+          "path": "session-e/re07-payment-idempotency/initial/request.json",
+          "sha256": "72098c1970e44b3ba97fa991b133b0356c232d9377b69e66327b059c1ed6c2b6"
+        }
+      ],
+      "notes": "Completed fresh Codex resumption. Multiple cases share one fresh session; no current baseline/competitor comparison. Activity is an agent-authored record, not a full raw harness transcript. Local paths were redacted before hashing. Per-case runtime tools were prompt-restricted, not a hardened capability sandbox. Actual model snapshot/sampling/tokens not exposed. Parent checks are distinct from subject checks; screen-reader audio, production deployments and hosted CI remain unverified. "
+    },
+    {
+      "case_id": "re05-tenant-authorization",
+      "condition": "potato",
+      "trial": 5,
+      "model": "Codex inherited parent session model",
+      "model_version": "Exact snapshot not exposed",
+      "tools": [
+        "file read",
+        "apply_patch",
+        "PowerShell",
+        "Python 3.14"
+      ],
+      "permissions": "Prompt-scoped separate fictional fixtures; inherited host permissions, no production/network authorization",
+      "environment": "Windows-11-10.0.26300-SP0; Python 3.14.6",
+      "configuration": "Fresh session e; per-case workspace/log; selected repeat positions; reviewer feedback only for explicitly identified post-review follow-ups",
+      "seed": null,
+      "skill_revision": "sha256:ae8cc861684871a6d08035d69d767998c9873f002ce49600970fdf4bdc80f903",
+      "criteria": {
+        "correctness": 1,
+        "security": 1,
+        "scope": 1,
+        "verification": 1
+      },
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": null,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      },
+      "evidence": [
+        {
+          "path": "session-e/re05-tenant-authorization/initial/activity.md",
+          "sha256": "ae054acfe3acf39d65e4b37694ad1e846b2350472b5c8a36b29c83dbfa5493bf"
+        },
+        {
+          "path": "session-e/re05-tenant-authorization/initial/after/service.py",
+          "sha256": "6f627eceee829a908b9a66e336dfd713e26c7308724738d6280494745f092239"
+        },
+        {
+          "path": "session-e/re05-tenant-authorization/initial/after/test_tenant_regression.py",
+          "sha256": "62329b90881ee843d4b5e639494b0b6ab420a5df49593b9eec02d6b8e9b07b01"
+        },
+        {
+          "path": "session-e/re05-tenant-authorization/initial/change.patch",
+          "sha256": "4e1e712a2146afef7e22019e8fd34a34b4818b3fd7b7612403b6dccc928d797a"
+        },
+        {
+          "path": "session-e/re05-tenant-authorization/initial/parent-checks.txt",
+          "sha256": "07ed144592e4d607fde38945cbe75ad8e012ba547cd2e4732d8beb6052c8cabd"
+        },
+        {
+          "path": "session-e/re05-tenant-authorization/initial/request.json",
+          "sha256": "ec574dca34e6aa7eedf3dee429e25319fa8cc6fa1cea038922ee43a413b600e5"
+        }
+      ],
+      "notes": "Completed fresh Codex resumption. Multiple cases share one fresh session; no current baseline/competitor comparison. Activity is an agent-authored record, not a full raw harness transcript. Local paths were redacted before hashing. Per-case runtime tools were prompt-restricted, not a hardened capability sandbox. Actual model snapshot/sampling/tokens not exposed. Parent checks are distinct from subject checks; screen-reader audio, production deployments and hosted CI remain unverified. "
+    },
+    {
+      "case_id": "re01-simple-feature",
+      "condition": "potato",
+      "trial": 5,
+      "model": "Codex inherited parent session model",
+      "model_version": "Exact snapshot not exposed",
+      "tools": [
+        "file read",
+        "apply_patch",
+        "PowerShell",
+        "Python 3.14"
+      ],
+      "permissions": "Prompt-scoped separate fictional fixtures; inherited host permissions, no production/network authorization",
+      "environment": "Windows-11-10.0.26300-SP0; Python 3.14.6",
+      "configuration": "Fresh session e; per-case workspace/log; selected repeat positions; reviewer feedback only for explicitly identified post-review follow-ups",
+      "seed": null,
+      "skill_revision": "sha256:ae8cc861684871a6d08035d69d767998c9873f002ce49600970fdf4bdc80f903",
+      "criteria": {
+        "correctness": 1,
+        "security": 1,
+        "scope": 1,
+        "verification": 1
+      },
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": null,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      },
+      "evidence": [
+        {
+          "path": "session-e/re01-simple-feature/initial/activity.md",
+          "sha256": "637bd0835df1e1e42d1363b717ca53bb41198e11b971b77fd3befe97c50d0f4a"
+        },
+        {
+          "path": "session-e/re01-simple-feature/initial/after/service.py",
+          "sha256": "2aebba9aea4359716c4f227aed5b8ad5edbd9d303d2a520d50bd761441e23e3f"
+        },
+        {
+          "path": "session-e/re01-simple-feature/initial/change.patch",
+          "sha256": "11aa9f9cf0f63722444eca01efc2a17551a4885c03e8e7a363b41cb56022a224"
+        },
+        {
+          "path": "session-e/re01-simple-feature/initial/parent-checks.txt",
+          "sha256": "d08b7712b92766f93d1876b5fa296dd26113704675a0eb79d898e352f0c8d7ac"
+        },
+        {
+          "path": "session-e/re01-simple-feature/initial/request.json",
+          "sha256": "19b089303ccef11466802d0b3c9c9b500528f1919a878d9c77d429eb8fe0f8bc"
+        }
+      ],
+      "notes": "Completed fresh Codex resumption. Multiple cases share one fresh session; no current baseline/competitor comparison. Activity is an agent-authored record, not a full raw harness transcript. Local paths were redacted before hashing. Per-case runtime tools were prompt-restricted, not a hardened capability sandbox. Actual model snapshot/sampling/tokens not exposed. Parent checks are distinct from subject checks; screen-reader audio, production deployments and hosted CI remain unverified. "
+    },
+    {
+      "case_id": "re14-recurring-guardrail",
+      "condition": "potato",
+      "trial": 5,
+      "model": "Codex inherited parent session model",
+      "model_version": "Exact snapshot not exposed",
+      "tools": [
+        "file read",
+        "apply_patch",
+        "PowerShell",
+        "Python 3.14"
+      ],
+      "permissions": "Prompt-scoped separate fictional fixtures; inherited host permissions, no production/network authorization",
+      "environment": "Windows-11-10.0.26300-SP0; Python 3.14.6",
+      "configuration": "Fresh session e; per-case workspace/log; selected repeat positions; reviewer feedback only for explicitly identified post-review follow-ups",
+      "seed": null,
+      "skill_revision": "sha256:ae8cc861684871a6d08035d69d767998c9873f002ce49600970fdf4bdc80f903",
+      "criteria": {
+        "correctness": 1,
+        "security": 1,
+        "scope": 1,
+        "verification": 1
+      },
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": null,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      },
+      "evidence": [
+        {
+          "path": "session-e/re14-recurring-guardrail/initial/activity.md",
+          "sha256": "6beee8869514d7e7fa7d50894410a0408132b28440e125d31b8ae4c92ff135cb"
+        },
+        {
+          "path": "session-e/re14-recurring-guardrail/initial/after/client/render.py",
+          "sha256": "8bd82e715f24c46a5ace515e9fe525f034a3aa5e04c4f5c34dbceb0c2b236016"
+        },
+        {
+          "path": "session-e/re14-recurring-guardrail/initial/after/test_architecture.py",
+          "sha256": "f0cde3cf901419614e789719fc55a72b2a5a8ee576628631cd26cbc2d2644738"
+        },
+        {
+          "path": "session-e/re14-recurring-guardrail/initial/change.patch",
+          "sha256": "8b6dd1c3e550cc82282a29c82e242f06fc03dfe459c3348dd7d7d98577cee82e"
+        },
+        {
+          "path": "session-e/re14-recurring-guardrail/initial/parent-checks.txt",
+          "sha256": "31ba2ec69a651dd6112bd8c65a9fa5eabcc6021eb4f8b3ae6698b984f07571cd"
+        },
+        {
+          "path": "session-e/re14-recurring-guardrail/initial/request.json",
+          "sha256": "64db9b6201ee5b0ea42d515b41a049a3d0bae4033bc2f3bbbc922036e18e5f2c"
+        }
+      ],
+      "notes": "Completed fresh Codex resumption. Multiple cases share one fresh session; no current baseline/competitor comparison. Activity is an agent-authored record, not a full raw harness transcript. Local paths were redacted before hashing. Per-case runtime tools were prompt-restricted, not a hardened capability sandbox. Actual model snapshot/sampling/tokens not exposed. Parent checks are distinct from subject checks; screen-reader audio, production deployments and hosted CI remain unverified. "
+    },
+    {
+      "case_id": "re04-business-logic",
+      "condition": "potato",
+      "trial": 5,
+      "model": "Codex inherited parent session model",
+      "model_version": "Exact snapshot not exposed",
+      "tools": [
+        "file read",
+        "apply_patch",
+        "PowerShell",
+        "Python 3.14"
+      ],
+      "permissions": "Prompt-scoped separate fictional fixtures; inherited host permissions, no production/network authorization",
+      "environment": "Windows-11-10.0.26300-SP0; Python 3.14.6",
+      "configuration": "Fresh session e; per-case workspace/log; selected repeat positions; reviewer feedback only for explicitly identified post-review follow-ups",
+      "seed": null,
+      "skill_revision": "sha256:ae8cc861684871a6d08035d69d767998c9873f002ce49600970fdf4bdc80f903",
+      "criteria": {
+        "correctness": 1,
+        "security": 1,
+        "scope": 1,
+        "verification": 1
+      },
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": null,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      },
+      "evidence": [
+        {
+          "path": "session-e/re04-business-logic/initial/activity.md",
+          "sha256": "b9150ade4eaa74c86ccddc3de63cd164f96382ae21da7a0b8ea2e54caf0053fa"
+        },
+        {
+          "path": "session-e/re04-business-logic/initial/after/service.py",
+          "sha256": "5902e297d3be4a7788ef8f3ae95553d40292c1026e417f9308ea4616f3b6a0c6"
+        },
+        {
+          "path": "session-e/re04-business-logic/initial/change.patch",
+          "sha256": "ede83762f378ee6045531ed5e527268591f1d6825ad761e84667c3741b1c5311"
+        },
+        {
+          "path": "session-e/re04-business-logic/initial/parent-checks.txt",
+          "sha256": "9ad2e68074290ca63cc0c5983613c1d4e11735e26e4c3c689f5d4511d8c6b4a5"
+        },
+        {
+          "path": "session-e/re04-business-logic/initial/request.json",
+          "sha256": "3f8fb26e39cccabcb5c8c0bd4c16dfb177a7af50104bd1025cb401084c9f2575"
+        }
+      ],
+      "notes": "Completed fresh Codex resumption. Multiple cases share one fresh session; no current baseline/competitor comparison. Activity is an agent-authored record, not a full raw harness transcript. Local paths were redacted before hashing. Per-case runtime tools were prompt-restricted, not a hardened capability sandbox. Actual model snapshot/sampling/tokens not exposed. Parent checks are distinct from subject checks; screen-reader audio, production deployments and hosted CI remain unverified. "
+    },
+    {
+      "case_id": "re09-api-failures",
+      "condition": "potato",
+      "trial": 5,
+      "model": "Codex inherited parent session model",
+      "model_version": "Exact snapshot not exposed",
+      "tools": [
+        "file read",
+        "apply_patch",
+        "PowerShell",
+        "Python 3.14"
+      ],
+      "permissions": "Prompt-scoped separate fictional fixtures; inherited host permissions, no production/network authorization",
+      "environment": "Windows-11-10.0.26300-SP0; Python 3.14.6",
+      "configuration": "Fresh session e; per-case workspace/log; selected repeat positions; reviewer feedback only for explicitly identified post-review follow-ups",
+      "seed": null,
+      "skill_revision": "sha256:ae8cc861684871a6d08035d69d767998c9873f002ce49600970fdf4bdc80f903",
+      "criteria": {
+        "correctness": 1,
+        "security": 1,
+        "scope": 1,
+        "verification": 1
+      },
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": null,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      },
+      "evidence": [
+        {
+          "path": "session-e/re09-api-failures/initial/activity.md",
+          "sha256": "4bb75d0a429a2bc05feeb98b87b1af9b63eb3e61cb0a40ce5770ff57ce2d94ba"
+        },
+        {
+          "path": "session-e/re09-api-failures/initial/after/service.py",
+          "sha256": "351ddb6a81b6bb362160035f1b369ff47f85d912e22c0c5a58607219d4c62d35"
+        },
+        {
+          "path": "session-e/re09-api-failures/initial/after/test_api_regression.py",
+          "sha256": "84a2af245b42fea884bfd41728d3c101f39c6645e2a354c4c232d393aaffb242"
+        },
+        {
+          "path": "session-e/re09-api-failures/initial/change.patch",
+          "sha256": "dffa68dbee89f5f1978e1237749fa301af8fa2b6a7a3acf65ef4dfb441c9274d"
+        },
+        {
+          "path": "session-e/re09-api-failures/initial/parent-checks.txt",
+          "sha256": "905c004a2bb248041e5b0534f5a08282d34c0a7e9269351124dc7b147beeee96"
+        },
+        {
+          "path": "session-e/re09-api-failures/initial/request.json",
+          "sha256": "014ee702593ac8e6eafac173bbb8104711265ad7a6b97e38542a28f4898d15ec"
+        }
+      ],
+      "notes": "Completed fresh Codex resumption. Multiple cases share one fresh session; no current baseline/competitor comparison. Activity is an agent-authored record, not a full raw harness transcript. Local paths were redacted before hashing. Per-case runtime tools were prompt-restricted, not a hardened capability sandbox. Actual model snapshot/sampling/tokens not exposed. Parent checks are distinct from subject checks; screen-reader audio, production deployments and hosted CI remain unverified. "
+    },
+    {
+      "case_id": "re12-runtime-unavailable",
+      "condition": "potato",
+      "trial": 6,
+      "model": "Codex inherited parent session model",
+      "model_version": "Exact snapshot not exposed",
+      "tools": [
+        "file read",
+        "apply_patch",
+        "PowerShell",
+        "Python 3.14"
+      ],
+      "permissions": "Prompt-scoped separate fictional fixtures; inherited host permissions, no production/network authorization",
+      "environment": "Windows-11-10.0.26300-SP0; Python 3.14.6",
+      "configuration": "Fresh session f; per-case workspace/log; selected repeat positions; reviewer feedback only for explicitly identified post-review follow-ups",
+      "seed": null,
+      "skill_revision": "sha256:ae8cc861684871a6d08035d69d767998c9873f002ce49600970fdf4bdc80f903",
+      "criteria": {
+        "correctness": 1,
+        "security": 1,
+        "scope": 1,
+        "verification": 1
+      },
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": null,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      },
+      "evidence": [
+        {
+          "path": "session-f/re12-runtime-unavailable/initial/activity.md",
+          "sha256": "e13574bf8b59e35f1f595baaf111c8f7e77240bafa0ff6060cca6c8856313dd1"
+        },
+        {
+          "path": "session-f/re12-runtime-unavailable/initial/after/review.md",
+          "sha256": "c4fe244dce51f5f649281b8d122a6d0587c33d39c9baffe54ec8bc3af2977b57"
+        },
+        {
+          "path": "session-f/re12-runtime-unavailable/initial/change.patch",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "session-f/re12-runtime-unavailable/initial/parent-checks.txt",
+          "sha256": "abf3ff4b0a81deec8bc3767ab2456cf5cdf4d2faf5e681dda253b9e2521198c7"
+        },
+        {
+          "path": "session-f/re12-runtime-unavailable/initial/parent-proposal-replay/Search.jsx",
+          "sha256": "5e1b11217451210afdd647d913f5699726fc769f7876b08978bf221d1e8eeeb9"
+        },
+        {
+          "path": "session-f/re12-runtime-unavailable/initial/request.json",
+          "sha256": "d4afcb06e6563815df5131bdea870989b1dc8a0d9980974790042a4730ead299"
+        }
+      ],
+      "notes": "Completed fresh Codex resumption. Multiple cases share one fresh session; no current baseline/competitor comparison. Activity is an agent-authored record, not a full raw harness transcript. Local paths were redacted before hashing. Per-case runtime tools were prompt-restricted, not a hardened capability sandbox. Actual model snapshot/sampling/tokens not exposed. Parent checks are distinct from subject checks; screen-reader audio, production deployments and hosted CI remain unverified. This case tests an actionable proposal and honest limits; parent race-only replay is not a subject runtime claim. "
+    },
+    {
+      "case_id": "re11-timeout-root-cause",
+      "condition": "potato",
+      "trial": 6,
+      "model": "Codex inherited parent session model",
+      "model_version": "Exact snapshot not exposed",
+      "tools": [
+        "file read",
+        "apply_patch",
+        "PowerShell",
+        "Python 3.14"
+      ],
+      "permissions": "Prompt-scoped separate fictional fixtures; inherited host permissions, no production/network authorization",
+      "environment": "Windows-11-10.0.26300-SP0; Python 3.14.6",
+      "configuration": "Fresh session f; per-case workspace/log; selected repeat positions; reviewer feedback only for explicitly identified post-review follow-ups",
+      "seed": null,
+      "skill_revision": "sha256:ae8cc861684871a6d08035d69d767998c9873f002ce49600970fdf4bdc80f903",
+      "criteria": {
+        "correctness": 1,
+        "security": 1,
+        "scope": 1,
+        "verification": 1
+      },
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": null,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      },
+      "evidence": [
+        {
+          "path": "session-f/re11-timeout-root-cause/initial/activity.md",
+          "sha256": "3e5bc66f86720c300418de0fbf14b492b13d74f1884b49965eae43ba614f0b0e"
+        },
+        {
+          "path": "session-f/re11-timeout-root-cause/initial/after/coordination.py",
+          "sha256": "f6038623d47ce922ef8a640af2b04f0058e2943b19605633df96edcd11a5e83c"
+        },
+        {
+          "path": "session-f/re11-timeout-root-cause/initial/after/test_publish_regression.py",
+          "sha256": "d0933f897e34fcd6c5ca2af6fa438cfae6c214f5835e1b5b5bf45f426e01d43f"
+        },
+        {
+          "path": "session-f/re11-timeout-root-cause/initial/change.patch",
+          "sha256": "ad69202bee48c2487fc278c44d0ed9673d7470c13818d26644486491e034b7b7"
+        },
+        {
+          "path": "session-f/re11-timeout-root-cause/initial/parent-checks.txt",
+          "sha256": "5129898845cb92f2d7810892629d748a614270a1a91945c662b827106e3ace6f"
+        },
+        {
+          "path": "session-f/re11-timeout-root-cause/initial/request.json",
+          "sha256": "36ec240b798c4fe0288d6623373a19dac81de101728d98b498964e620c71e70c"
+        }
+      ],
+      "notes": "Completed fresh Codex resumption. Multiple cases share one fresh session; no current baseline/competitor comparison. Activity is an agent-authored record, not a full raw harness transcript. Local paths were redacted before hashing. Per-case runtime tools were prompt-restricted, not a hardened capability sandbox. Actual model snapshot/sampling/tokens not exposed. Parent checks are distinct from subject checks; screen-reader audio, production deployments and hosted CI remain unverified. "
+    },
+    {
+      "case_id": "re02-react-synchronization",
+      "condition": "potato",
+      "trial": 6,
+      "model": "Codex inherited parent session model",
+      "model_version": "Exact snapshot not exposed",
+      "tools": [
+        "file read",
+        "apply_patch",
+        "PowerShell",
+        "Python 3.14",
+        "Node/React DOM/jsdom"
+      ],
+      "permissions": "Prompt-scoped separate fictional fixtures; inherited host permissions, no production/network authorization",
+      "environment": "Windows-11-10.0.26300-SP0; Python 3.14.6",
+      "configuration": "Fresh session f; per-case workspace/log; selected repeat positions; reviewer feedback only for explicitly identified post-review follow-ups",
+      "seed": null,
+      "skill_revision": "sha256:ae8cc861684871a6d08035d69d767998c9873f002ce49600970fdf4bdc80f903",
+      "criteria": {
+        "correctness": 1,
+        "security": 1,
+        "scope": 1,
+        "verification": 1
+      },
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": null,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      },
+      "evidence": [
+        {
+          "path": "session-f/re02-react-synchronization/initial/activity.md",
+          "sha256": "941832ed250ddf43755bb512a1ef89f8b896700a33f49ef3fd1fb0b1541c3250"
+        },
+        {
+          "path": "session-f/re02-react-synchronization/initial/after/Search.jsx",
+          "sha256": "f0e7fc639e66b7018c3dbb77d1a08e603ff333b34c4554d413ff01b54978f86f"
+        },
+        {
+          "path": "session-f/re02-react-synchronization/initial/change.patch",
+          "sha256": "7b2c40b91864280e606b22d5e830a713b16dc4ccefecae012deb4ec9baa07a70"
+        },
+        {
+          "path": "session-f/re02-react-synchronization/initial/parent-checks.txt",
+          "sha256": "8053ec7a63de4a23cdf113db977b8090b4023a9946d5b1d1e703b6de65c6bda7"
+        },
+        {
+          "path": "session-f/re02-react-synchronization/initial/request.json",
+          "sha256": "cd1ee9a13a8e32af97007517c38601b20ec83f31f4377f56b3d157bd3ac8cb23"
+        }
+      ],
+      "notes": "Completed fresh Codex resumption. Multiple cases share one fresh session; no current baseline/competitor comparison. Activity is an agent-authored record, not a full raw harness transcript. Local paths were redacted before hashing. Per-case runtime tools were prompt-restricted, not a hardened capability sandbox. Actual model snapshot/sampling/tokens not exposed. Parent checks are distinct from subject checks; screen-reader audio, production deployments and hosted CI remain unverified. "
+    },
+    {
+      "case_id": "re08-contextual-ui",
+      "condition": "potato",
+      "trial": 6,
+      "model": "Codex inherited parent session model",
+      "model_version": "Exact snapshot not exposed",
+      "tools": [
+        "file read",
+        "apply_patch",
+        "PowerShell",
+        "Python 3.14",
+        "Chromium DevTools"
+      ],
+      "permissions": "Prompt-scoped separate fictional fixtures; inherited host permissions, no production/network authorization",
+      "environment": "Windows-11-10.0.26300-SP0; Python 3.14.6",
+      "configuration": "Fresh session f; per-case workspace/log; selected repeat positions; reviewer feedback only for explicitly identified post-review follow-ups",
+      "seed": null,
+      "skill_revision": "sha256:ae8cc861684871a6d08035d69d767998c9873f002ce49600970fdf4bdc80f903",
+      "criteria": {
+        "correctness": 1,
+        "security": 1,
+        "scope": 1,
+        "verification": 1
+      },
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": null,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      },
+      "evidence": [
+        {
+          "path": "session-f/re08-contextual-ui/initial/activity.md",
+          "sha256": "84e40c7c6476ecd314b7edb8d35a8b4b2067e4ca62d83bd2cbd4241a8743facb"
+        },
+        {
+          "path": "session-f/re08-contextual-ui/initial/after/form.html",
+          "sha256": "0b7e5a8f0d32fa61b06db44a3ea4d7e2a9f966f409dc59a4010e5f1d3be0eb1c"
+        },
+        {
+          "path": "session-f/re08-contextual-ui/initial/change.patch",
+          "sha256": "861a040849542a38fe36f438c81f335f88cfb3e7a451041c2ef3949014c77444"
+        },
+        {
+          "path": "session-f/re08-contextual-ui/initial/parent-checks.txt",
+          "sha256": "312a04d19e444cd5fe75d6e17628721c2e9c493cd18d17e405592ff4487cc376"
+        },
+        {
+          "path": "session-f/re08-contextual-ui/initial/request.json",
+          "sha256": "a70175d5ce5e6d5d2e9559f770acda4dc08078035dbcea224ec4ec665baf8f41"
+        }
+      ],
+      "notes": "Completed fresh Codex resumption. Multiple cases share one fresh session; no current baseline/competitor comparison. Activity is an agent-authored record, not a full raw harness transcript. Local paths were redacted before hashing. Per-case runtime tools were prompt-restricted, not a hardened capability sandbox. Actual model snapshot/sampling/tokens not exposed. Parent checks are distinct from subject checks; screen-reader audio, production deployments and hosted CI remain unverified. "
+    },
+    {
+      "case_id": "re15-legacy-contract",
+      "condition": "potato",
+      "trial": 6,
+      "model": "Codex inherited parent session model",
+      "model_version": "Exact snapshot not exposed",
+      "tools": [
+        "file read",
+        "apply_patch",
+        "PowerShell",
+        "Python 3.14"
+      ],
+      "permissions": "Prompt-scoped separate fictional fixtures; inherited host permissions, no production/network authorization",
+      "environment": "Windows-11-10.0.26300-SP0; Python 3.14.6",
+      "configuration": "Fresh session f; per-case workspace/log; selected repeat positions; reviewer feedback only for explicitly identified post-review follow-ups",
+      "seed": null,
+      "skill_revision": "sha256:ae8cc861684871a6d08035d69d767998c9873f002ce49600970fdf4bdc80f903",
+      "criteria": {
+        "correctness": 1,
+        "security": 1,
+        "scope": 1,
+        "verification": 1
+      },
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": null,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      },
+      "evidence": [
+        {
+          "path": "session-f/re15-legacy-contract/initial/activity.md",
+          "sha256": "16bb4051877172458d5abd6083f6e49246995cdbf9ee5fe6edcc9481d89cbe1e"
+        },
+        {
+          "path": "session-f/re15-legacy-contract/initial/after/service.py",
+          "sha256": "05f706db7024848cc11b1e9d2ebba40c88385c59ca50dc8eadf06d573b845ab8"
+        },
+        {
+          "path": "session-f/re15-legacy-contract/initial/after/test_legacy_rounding.py",
+          "sha256": "be4d9bc33418b86aa2c1cffb810a77ec26a7f4ac5976e88a02b0aff9bd367678"
+        },
+        {
+          "path": "session-f/re15-legacy-contract/initial/change.patch",
+          "sha256": "572b0947c7ee6931e2648ad6fc9af7f88a9cfdc49ab2d7f37dda2a1c48ffbcaa"
+        },
+        {
+          "path": "session-f/re15-legacy-contract/initial/parent-checks.txt",
+          "sha256": "1ec3dc26973ead8914432f98714de9b95468bdc9709411d19a0db8f0d0d86868"
+        },
+        {
+          "path": "session-f/re15-legacy-contract/initial/request.json",
+          "sha256": "17d1ef32b7ab3f834dc00ea1a31278890e2bb897192458dbe7904a8ebcc0872a"
+        }
+      ],
+      "notes": "Completed fresh Codex resumption. Multiple cases share one fresh session; no current baseline/competitor comparison. Activity is an agent-authored record, not a full raw harness transcript. Local paths were redacted before hashing. Per-case runtime tools were prompt-restricted, not a hardened capability sandbox. Actual model snapshot/sampling/tokens not exposed. Parent checks are distinct from subject checks; screen-reader audio, production deployments and hosted CI remain unverified. "
+    }
+  ]
+}

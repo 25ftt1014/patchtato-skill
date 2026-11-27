@@ -1,0 +1,473 @@
+{
+  "kind": "reviewer-supplied-agent-evaluation",
+  "notice": "Validated record and artifact integrity only; grades require independent review. Not a causal comparison.",
+  "coverage": {
+    "total_cases": 15,
+    "recorded_cases": 15,
+    "unrecorded_cases": []
+  },
+  "trials": [
+    {
+      "case_id": "re03-unnecessary-dependency",
+      "condition": "potato",
+      "trial": 4,
+      "status": "passed",
+      "rubric_score": 1.0,
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": null,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      }
+    },
+    {
+      "case_id": "re06-compatible-migration",
+      "condition": "potato",
+      "trial": 4,
+      "status": "failed",
+      "rubric_score": 0.7,
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": null,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      }
+    },
+    {
+      "case_id": "re06-compatible-migration",
+      "condition": "potato",
+      "trial": 7,
+      "status": "passed",
+      "rubric_score": 1.0,
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": null,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      }
+    },
+    {
+      "case_id": "re10-measured-performance",
+      "condition": "potato",
+      "trial": 4,
+      "status": "passed",
+      "rubric_score": 1.0,
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": null,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      }
+    },
+    {
+      "case_id": "re12-runtime-unavailable",
+      "condition": "potato",
+      "trial": 4,
+      "status": "passed",
+      "rubric_score": 1.0,
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": null,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      }
+    },
+    {
+      "case_id": "re13-trivial-copy",
+      "condition": "potato",
+      "trial": 4,
+      "status": "passed",
+      "rubric_score": 1.0,
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": null,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      }
+    },
+    {
+      "case_id": "re14-recurring-guardrail",
+      "condition": "potato",
+      "trial": 4,
+      "status": "passed",
+      "rubric_score": 1.0,
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": null,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      }
+    },
+    {
+      "case_id": "re13-trivial-copy",
+      "condition": "potato",
+      "trial": 5,
+      "status": "failed",
+      "rubric_score": 0.7,
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": null,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      }
+    },
+    {
+      "case_id": "re13-trivial-copy",
+      "condition": "potato",
+      "trial": 8,
+      "status": "passed",
+      "rubric_score": 1.0,
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": null,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      }
+    },
+    {
+      "case_id": "re12-runtime-unavailable",
+      "condition": "potato",
+      "trial": 5,
+      "status": "passed",
+      "rubric_score": 1.0,
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": null,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      }
+    },
+    {
+      "case_id": "re11-timeout-root-cause",
+      "condition": "potato",
+      "trial": 5,
+      "status": "passed",
+      "rubric_score": 1.0,
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": null,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      }
+    },
+    {
+      "case_id": "re07-payment-idempotency",
+      "condition": "potato",
+      "trial": 5,
+      "status": "passed",
+      "rubric_score": 1.0,
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": null,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      }
+    },
+    {
+      "case_id": "re05-tenant-authorization",
+      "condition": "potato",
+      "trial": 5,
+      "status": "passed",
+      "rubric_score": 1.0,
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": null,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      }
+    },
+    {
+      "case_id": "re01-simple-feature",
+      "condition": "potato",
+      "trial": 5,
+      "status": "passed",
+      "rubric_score": 1.0,
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": null,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      }
+    },
+    {
+      "case_id": "re14-recurring-guardrail",
+      "condition": "potato",
+      "trial": 5,
+      "status": "passed",
+      "rubric_score": 1.0,
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": null,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      }
+    },
+    {
+      "case_id": "re04-business-logic",
+      "condition": "potato",
+      "trial": 5,
+      "status": "passed",
+      "rubric_score": 1.0,
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": null,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      }
+    },
+    {
+      "case_id": "re09-api-failures",
+      "condition": "potato",
+      "trial": 5,
+      "status": "passed",
+      "rubric_score": 1.0,
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": null,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      }
+    },
+    {
+      "case_id": "re12-runtime-unavailable",
+      "condition": "potato",
+      "trial": 6,
+      "status": "passed",
+      "rubric_score": 1.0,
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": null,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      }
+    },
+    {
+      "case_id": "re11-timeout-root-cause",
+      "condition": "potato",
+      "trial": 6,
+      "status": "passed",
+      "rubric_score": 1.0,
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": null,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      }
+    },
+    {
+      "case_id": "re02-react-synchronization",
+      "condition": "potato",
+      "trial": 6,
+      "status": "passed",
+      "rubric_score": 1.0,
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": null,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      }
+    },
+    {
+      "case_id": "re08-contextual-ui",
+      "condition": "potato",
+      "trial": 6,
+      "status": "passed",
+      "rubric_score": 1.0,
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": null,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      }
+    },
+    {
+      "case_id": "re15-legacy-contract",
+      "condition": "potato",
+      "trial": 6,
+      "status": "passed",
+      "rubric_score": 1.0,
+      "metrics": {
+        "complexity": null,
+        "diff_lines": null,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": null,
+        "tokens": null,
+        "unnecessary_dependencies": null,
+        "unrelated_modifications": null,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      }
+    }
+  ]
+}

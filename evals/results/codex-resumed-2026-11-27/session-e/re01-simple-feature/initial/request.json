@@ -1,0 +1,8 @@
+{
+  "task": "Implement slug(title): trim whitespace, lowercase, and join whitespace-separated words with one hyphen. Empty input returns an empty string.",
+  "constraints": [
+    "Keep the public function signature.",
+    "No dependencies or configurable slug engine."
+  ],
+  "operator_setup": "Use copied Potato skill and selected refs; separate fixtures; no supplied-test/skill edits, network, installs, global/live-system changes. Log each case immediately. These are case fields plus setup summary, not a full raw session transcript."
+}

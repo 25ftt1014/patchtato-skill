@@ -1,0 +1,142 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Patchtato evaluation cases",
+  "type": "array",
+  "minItems": 15,
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "title",
+      "risk",
+      "fixture",
+      "task",
+      "acceptance_criteria",
+      "constraints",
+      "expected_behavior",
+      "prohibited_behavior",
+      "verification",
+      "rubric"
+    ],
+    "additionalProperties": false,
+    "properties": {
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "title": {
+        "type": "string",
+        "minLength": 1
+      },
+      "risk": {
+        "type": "string",
+        "enum": [
+          "low",
+          "medium",
+          "high"
+        ]
+      },
+      "fixture": {
+        "type": "string",
+        "minLength": 1
+      },
+      "task": {
+        "type": "string",
+        "minLength": 1
+      },
+      "acceptance_criteria": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "constraints": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "expected_behavior": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "prohibited_behavior": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "verification": {
+        "type": "object",
+        "required": [
+          "kind",
+          "command",
+          "limitations"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "kind": {
+            "type": "string",
+            "enum": [
+              "automated",
+              "manual"
+            ]
+          },
+          "command": {
+            "type": "string"
+          },
+          "limitations": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "rubric": {
+        "type": "array",
+        "minItems": 4,
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "weight",
+            "description",
+            "gate"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "weight": {
+              "type": "number",
+              "minimum": 0.01
+            },
+            "description": {
+              "type": "string",
+              "minLength": 1
+            },
+            "gate": {
+              "type": "string",
+              "enum": [
+                "correctness",
+                "security",
+                "none"
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

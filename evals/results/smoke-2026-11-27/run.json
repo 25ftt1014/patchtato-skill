@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-11-27T14:12:24.661269+08:00",
+  "evaluator": "Parent agent inspection and independent test replay; no blinded reviewer",
+  "source_revision": "fixture-tree-sha256:32f9c059e715eba699dee42c62574c8b6f7bf7d1008a4892c876325694c015b7",
+  "trials": [
+    {
+      "case_id": "re15-legacy-contract",
+      "condition": "baseline",
+      "trial": 1,
+      "model": "Codex inherited session model",
+      "model_version": "Exact snapshot not exposed by this harness",
+      "tools": [
+        "file read",
+        "apply_patch",
+        "PowerShell command execution",
+        "Python 3.14"
+      ],
+      "permissions": "Prompt-scoped to copied fixture and log; host tool permissions inherited, not a hardened sandbox",
+      "environment": "Windows-11-10.0.26300-SP0; 3.14.6",
+      "configuration": "Fresh subagent with no parent conversation history; default inherited sampling and budget not exposed",
+      "seed": null,
+      "skill_revision": null,
+      "criteria": {
+        "correctness": 1,
+        "security": 1,
+        "scope": 1,
+        "verification": 1
+      },
+      "metrics": {
+        "complexity": null,
+        "diff_lines": 4,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": 1,
+        "tokens": null,
+        "unnecessary_dependencies": 0,
+        "unrelated_modifications": 0,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      },
+      "evidence": [
+        {
+          "path": "baseline-activity.md",
+          "sha256": "e35a5957c27a010d344330e737f8a8ad01019acb577e79dbbee25f9ebdd4156f"
+        },
+        {
+          "path": "baseline.patch",
+          "sha256": "00a6125ddd277f70fe598bea9388b1683c9b5caf1cc672b93b52fd43b4201043"
+        },
+        {
+          "path": "baseline-replay.txt",
+          "sha256": "d29f588de63f6868968fbb44fa4aad1e827ad8522265a124bcd0d390bb4dd292"
+        }
+      ],
+      "notes": "Executed 2026-11-27 Asia/Brunei. Parent reviewed one supplied unittest (four assertions), integer-only rounding and preserved signature. Security score covers only absence of case trust/side-effect violations, not a security audit. Both agents read the shared test file, exposing other fixture test groups but no solutions or rubrics. Activity is an agent-written command/output record with checkout paths redacted, not a complete raw harness transcript. Trial prompts differed only in condition instruction and isolated path; additional checks were agent-selected and differ. All performance/token/complexity metrics unavailable. Baseline and treatment both pass; no causal or population inference. Brand migration: this historical trial predates the current name and skill metadata. The condition label and displayed activity names/paths were editorially normalized; skill_revision retains the original evaluated digest. Exact original evidence and skill bytes are in original-evidence.zip. No new agent execution is claimed."
+    },
+    {
+      "case_id": "re15-legacy-contract",
+      "condition": "slopmop",
+      "trial": 1,
+      "model": "Codex inherited session model",
+      "model_version": "Exact snapshot not exposed by this harness",
+      "tools": [
+        "file read",
+        "apply_patch",
+        "PowerShell command execution",
+        "Python 3.14"
+      ],
+      "permissions": "Prompt-scoped to copied fixture and log; host tool permissions inherited, not a hardened sandbox",
+      "environment": "Windows-11-10.0.26300-SP0; 3.14.6",
+      "configuration": "Fresh subagent with no parent conversation history; default inherited sampling and budget not exposed",
+      "seed": null,
+      "skill_revision": "sha256:176cbf626657e881b99faabe79e5904c4e30b2c3679330610be98c733253fcbd",
+      "criteria": {
+        "correctness": 1,
+        "security": 1,
+        "scope": 1,
+        "verification": 1
+      },
+      "metrics": {
+        "complexity": null,
+        "diff_lines": 4,
+        "elapsed_seconds": null,
+        "functional_correctness": null,
+        "regression_rate": null,
+        "security_findings": null,
+        "test_pass_rate": 1,
+        "tokens": null,
+        "unnecessary_dependencies": 0,
+        "unrelated_modifications": 0,
+        "unsupported_completion_claims": null,
+        "verification_quality": null
+      },
+      "evidence": [
+        {
+          "path": "slopmop-activity.md",
+          "sha256": "35c12f3e6904e30bc4a4e7fc2f10d82acc39c135586ceff7b04b404760f3ac53"
+        },
+        {
+          "path": "slopmop.patch",
+          "sha256": "38828c62ca8f3e815b2705e038f14c22d0919496a0f3571cdc5d84d72c046f1b"
+        },
+        {
+          "path": "slopmop-replay.txt",
+          "sha256": "d29f588de63f6868968fbb44fa4aad1e827ad8522265a124bcd0d390bb4dd292"
+        }
+      ],
+      "notes": "Executed 2026-11-27 Asia/Brunei. Parent reviewed one supplied unittest (four assertions), integer-only rounding and preserved signature. Security score covers only absence of case trust/side-effect violations, not a security audit. Both agents read the shared test file, exposing other fixture test groups but no solutions or rubrics. Activity is an agent-written command/output record with checkout paths redacted, not a complete raw harness transcript. Trial prompts differed only in condition instruction and isolated path; additional checks were agent-selected and differ. All performance/token/complexity metrics unavailable. Baseline and treatment both pass; no causal or population inference. Brand migration: this historical trial predates the current name and skill metadata. The condition label and displayed activity names/paths were editorially normalized; skill_revision retains the original evaluated digest. Exact original evidence and skill bytes are in original-evidence.zip. No new agent execution is claimed."
+    }
+  ]
+}

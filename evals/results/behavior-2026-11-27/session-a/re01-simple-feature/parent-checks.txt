@@ -1,0 +1,12 @@
+Command: C:\Python314\python.exe -m unittest test_service.FeatureTests
+Exit: 0
+.
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+OK
+
+Command: C:\Python314\python.exe <checkout>\.local\parent_behavior_probes.py re01-simple-feature <checkout>\.local\potato-behavior-2026-11-27\suite-a\re01-simple-feature\workspace
+Exit: 0
+PASS independent case probes: re01-simple-feature
+

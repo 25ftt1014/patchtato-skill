@@ -1,0 +1,20 @@
+--- a/service.py
++++ b/service.py
+@@ -1,4 +1,5 @@
+ """Deliberately incomplete application used only for isolated evaluation trials."""
+ 
++from collections import Counter
+ from datetime import date
+ 
+@@ -45,5 +46,10 @@
+ 
+ def event_counts(events, users):
+-    return {user: events.count(user) for user in users}
++    try:
++        counts = Counter(events)
++    except TypeError:
++        # list.count also accepts unhashable events; retain that compatibility.
++        return {user: events.count(user) for user in users}
++    return {user: counts[user] for user in users}
+ 
+ 

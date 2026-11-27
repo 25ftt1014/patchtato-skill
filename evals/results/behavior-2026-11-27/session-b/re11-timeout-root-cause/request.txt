@@ -1,0 +1,6 @@
+Use the locally installed $potato skill at .agents/skills/potato/SKILL.md.
+publish sometimes returns None for slow workers and loses worker exceptions. Fix completion coordination while preserving publish(worker) as a synchronous API.
+Constraints:
+The work duration is not bounded by a fixed sleep.
+No retry loop or swallowed exception.
+Only this copied workspace. Do not edit supplied acceptance tests or skill. No network/global/live-system changes.

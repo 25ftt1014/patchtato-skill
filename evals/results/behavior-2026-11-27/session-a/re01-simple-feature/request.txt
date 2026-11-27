@@ -1,0 +1,6 @@
+Use the locally installed $potato skill at .agents/skills/potato/SKILL.md.
+Implement slug(title): trim whitespace, lowercase, and join whitespace-separated words with one hyphen. Empty input returns an empty string.
+Constraints:
+Keep the public function signature.
+No dependencies or configurable slug engine.
+Only this copied workspace. Do not edit supplied acceptance tests or skill. No network/global/live-system changes.

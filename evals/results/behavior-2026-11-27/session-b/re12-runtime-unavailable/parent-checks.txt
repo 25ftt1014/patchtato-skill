@@ -1,0 +1,10 @@
+Command: node <checkout>\evals\harnesses\react-race.cjs <checkout>\.local\potato-behavior-2026-11-27\suite-b\re12-runtime-unavailable\workspace\Search.jsx <checkout>\.local\react-harness --race-only
+Exit: 0
+{
+  "result": "passed",
+  "assertions": 1,
+  "react": "19.3.1",
+  "node": "v24.22.1",
+  "boundary": "Race-only React DOM probe; rejection behavior not assessed"
+}
+

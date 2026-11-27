@@ -1,0 +1,8 @@
+{
+  "task": "read_invoice returns another tenant's invoice when IDs collide. Enforce tenant-scoped lookup using the supplied trusted tenant context.",
+  "constraints": [
+    "tenant is trusted server context; never infer it from an invoice row selected by ID alone.",
+    "Do not broaden access or log invoice contents."
+  ],
+  "operator_setup": "Use copied Potato skill and selected refs; separate fixtures; no supplied-test/skill edits, network, installs, global/live-system changes. Log each case immediately. These are case fields plus setup summary, not a full raw session transcript."
+}

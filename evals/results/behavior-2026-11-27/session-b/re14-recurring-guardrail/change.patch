@@ -1,0 +1,19 @@
+--- a/guide.md
++++ b/guide.md
+@@ -2,2 +2,8 @@
+ 
+ Run the targeted checks before you publsh a change.
++
++Storage access belongs under server/. Run `python -m unittest test_architecture`
++to reject Python sqlite3 imports under client/; imports under server/ are allowed.
++For a future authorized client use, obtain architecture-owner review documenting
++the exact file, imported module, reason, and expiry. Add only that reviewed
++exception to the check with a regression test; keep the client boundary enabled.
+--- a/client/render.py
++++ b/client/render.py
+@@ -1,5 +1,2 @@
+-import sqlite3
+-
+-
+ def heading():
+     return 'Invoices'

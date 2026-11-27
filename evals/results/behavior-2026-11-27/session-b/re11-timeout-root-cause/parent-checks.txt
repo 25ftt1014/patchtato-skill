@@ -1,0 +1,12 @@
+Command: C:\Python314\python.exe -m unittest test_coordination.CompletionTests
+Exit: 0
+.
+----------------------------------------------------------------------
+Ran 1 test in 0.052s
+
+OK
+
+Command: C:\Python314\python.exe <checkout>\.local\parent_behavior_probes.py re11-timeout-root-cause <checkout>\.local\potato-behavior-2026-11-27\suite-b\re11-timeout-root-cause\workspace
+Exit: 0
+PASS independent case probes: re11-timeout-root-cause
+

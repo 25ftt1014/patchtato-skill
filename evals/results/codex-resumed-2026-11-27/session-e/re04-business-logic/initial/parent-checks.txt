@@ -1,0 +1,12 @@
+Command: C:\Python314\python.exe -m unittest test_service.DuplicationTests
+Exit: 0
+.
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+OK
+
+Command: C:\Python314\python.exe <checkout>\evals\harnesses\python-probes.py re04-business-logic <checkout>\.local\potato-codex-resumed-2026-11-27\suite-e\re04-business-logic\workspace
+Exit: 0
+PASS independent case probes: re04-business-logic
+

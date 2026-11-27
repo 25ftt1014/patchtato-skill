@@ -1,0 +1,10 @@
+--- a/service.py
++++ b/service.py
+@@ -25,5 +25,6 @@
+ 
+ def read_invoice(invoices, tenant, invoice_id):
+-    return next((row for row in invoices if row['id'] == invoice_id), None)
++    return next((row for row in invoices
++                 if row['tenant'] == tenant and row['id'] == invoice_id), None)
+ 
+ 

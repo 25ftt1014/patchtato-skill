@@ -1,0 +1,9 @@
+Additional parent probe outside re12 acceptance scope. The subject race-only patch did not implement rejection UI. This does not turn the unstarted re02 case into an executed trial.
+Command: node <checkout>\evals\harnesses\react-race.cjs <checkout>\.local\potato-behavior-2026-11-27\suite-b\re12-runtime-unavailable\workspace\Search.jsx <checkout>\.local\react-harness
+Exit: 1
+AssertionError [ERR_ASSERTION]: current failure needs defined visible feedback
+
+false !== true
+
+    at check (<checkout>\evals\harnesses\react-race.cjs:39:53)
+    at <checkout>\evals\harnesses\react-race.cjs:62:3

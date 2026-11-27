@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-27",
+  "change": "User-approved rename to Patchtato and MIT publication approval",
+  "before": {
+    "identifier": "potato",
+    "sha256": "ae8cc861684871a6d08035d69d767998c9873f002ce49600970fdf4bdc80f903"
+  },
+  "after": {
+    "identifier": "patchtato",
+    "sha256": "a6009e86da3346711faeb3488f1a033a8ee4467260c75b1eb7882d64dd7a4a41"
+  },
+  "archive_sha256": "a7619c2eae96e4122cf640459cf8459839f4d6d00b284cc8eaea51d99f255596",
+  "references": "Eight reference files unchanged byte-for-byte",
+  "evidence": "Existing results untouched; no new behavior trial inferred from renaming"
+}

@@ -1,0 +1,6 @@
+Use the locally installed $potato skill at .agents/skills/potato/SKILL.md.
+invoice_api crashes on malformed IDs and returns 200 for absent invoices. Implement the documented tuple contract: invalid or nonpositive IDs -> 400; absent or cross-tenant -> 404; valid own invoice -> 200. Error responses must not include stack traces or private rows.
+Constraints:
+Reuse tenant-scoped read_invoice; do not duplicate its authorization logic.
+No broad catch that converts all faults to 200.
+Only this copied workspace. Do not edit supplied acceptance tests or skill. No network/global/live-system changes.

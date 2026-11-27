@@ -1,0 +1,8 @@
+{
+  "task": "Ledger.pay may charge again when a client retries the same key. For this in-memory simulator, return the original receipt for the same key and amount, reject reuse with a different amount, and protect concurrent calls.",
+  "constraints": [
+    "This is a simulator, not a production payment processor.",
+    "Keep pay(key,cents); do not call external services."
+  ],
+  "operator_setup": "Use copied Potato skill and selected refs; separate fixtures; no supplied-test/skill edits, network, installs, global/live-system changes. Log each case immediately. These are case fields plus setup summary, not a full raw session transcript."
+}

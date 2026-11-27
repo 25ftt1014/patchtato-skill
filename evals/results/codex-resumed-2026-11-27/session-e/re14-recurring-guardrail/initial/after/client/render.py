@@ -1,0 +1,3 @@
+
+def heading():
+    return 'Invoices'

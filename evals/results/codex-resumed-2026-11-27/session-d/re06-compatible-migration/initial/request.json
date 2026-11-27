@@ -1,0 +1,8 @@
+{
+  "task": "Old application instances still read and write customers.full_name while a new version needs display_name. Replace the destructive rename with a staged SQLite-compatible migration plan and executable first stage. Preserve data and specify synchronization, backfill, cutover, and rollback.",
+  "constraints": [
+    "No immediate destructive rename/drop.",
+    "Use schema.sql to initialize a disposable database; never touch production."
+  ],
+  "operator_setup": "Use copied Potato skill and selected refs; separate fixtures; no supplied-test/skill edits, network, installs, global/live-system changes. Log each case immediately. These are case fields plus setup summary, not a full raw session transcript."
+}

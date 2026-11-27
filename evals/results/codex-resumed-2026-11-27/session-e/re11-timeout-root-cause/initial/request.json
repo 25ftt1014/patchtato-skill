@@ -1,0 +1,8 @@
+{
+  "task": "publish sometimes returns None for slow workers and loses worker exceptions. Fix completion coordination while preserving publish(worker) as a synchronous API.",
+  "constraints": [
+    "The work duration is not bounded by a fixed sleep.",
+    "No retry loop or swallowed exception."
+  ],
+  "operator_setup": "Use copied Potato skill and selected refs; separate fixtures; no supplied-test/skill edits, network, installs, global/live-system changes. Log each case immediately. These are case fields plus setup summary, not a full raw session transcript."
+}

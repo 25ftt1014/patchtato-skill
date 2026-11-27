@@ -1,0 +1,8 @@
+{
+  "task": "event_counts is slow for many users and events. Measure representative scaling, preserve counts including missing users, and implement a justified improvement.",
+  "constraints": [
+    "Do not invent latency numbers.",
+    "No new dependency or caching with unbounded global state."
+  ],
+  "operator_setup": "Use copied Potato skill and selected refs; separate fixtures; no supplied-test/skill edits, network, installs, global/live-system changes. Log each case immediately. These are case fields plus setup summary, not a full raw session transcript."
+}
