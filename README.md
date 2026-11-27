@@ -1,13 +1,13 @@
 # Patchtato
 
+![Patchtato — Write less. Verify more. Engineering with evidence for Claude Code, Codex, Cursor, Gemini CLI and GitHub Copilot.](assets/patchtato-banner.png)
+
 **Write less. Verify more.**
 
 An open-source engineering skill by Rancang for **Claude Code, Codex, Cursor,
 Gemini CLI, GitHub Copilot, and other coding agents that support Agent Skills**.
 Patchtato helps agents make scoped changes, investigate root causes, and report
 evidence instead of treating generated code as a finished delivery.
-
-<img src="assets/slopmop.svg" alt="Original mop mascot" width="96" height="96">
 
 **Preview.** Repository: `25ftt1014/patchtato-skill`. Licensed under MIT,
 copyright 2026 Rancang and contributors. [Test status](docs/behavior-results.md) includes interrupted runs
