@@ -10,7 +10,8 @@ Model and agent versions, package version, date, tools, permissions and budget.
 ## Task and artifacts
 
 Minimal prompt, reviewed fixture, relevant patch and transcript with private data
-removed. State whether this was baseline, Slopmop, or another skill condition.
+removed. State whether this was baseline, Patchtato, a historical Potato/Slopmop
+revision, or another skill condition.
 
 ## Failure and evidence
 

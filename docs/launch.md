@@ -1,94 +1,120 @@
-> Historical launch draft from the Slopmop working-name phase. The public README
-> now leads with Patchtato. Do not post the older branded copy below without a new
-> owner review. Naming and MIT approval are recorded; hosted checks remain separate.
+# Patchtato launch kit
 
-# Launch after a reviewed preview
+Prepared 27 November 2026. The owner authorized sharing through GitHub and skill
+directories, Reddit/developer communities, LinkedIn and X. This file contains
+ready-to-use copy; a draft is not evidence of publication or acceptance.
 
-No promotional content has been submitted. The owner selected the public target
-and approved MIT/copyright. Verify hosted CI and installation from the public URL
-before promotional submissions. See [publication](publication.md).
-Use a preview/prerelease label until broader agent evaluation supports a stable
-release. Avoid a production-proven or token-saving claim.
+## Positioning
 
-**Hold public launch:** the user chose to keep this name locally while reviewing
-the [significant naming conflicts](naming-review.md). Do not submit these drafts,
-claim the name is unique, or imply affiliation with existing same-name tools.
+Patchtato helps coding-agent users make scoped changes and ask for evidence of
+the behavior that matters. The campaign angle is **a goofy potato demanding
+serious verification**. Attribution: an open-source project by Rancang.
+Primary tagline: **Write less. Verify more.**
 
-## Discoverability
+Audience: developers using Claude Code, Codex, Cursor and other compatible agents
+who need a repeatable debugging/review workflow without imposing a large process
+on every edit. The source review in [research](research.md) discusses adjacent
+workflow collections and alternatives; no competitor uplift is measured.
 
-Use the selected repository `25ftt1014/patchtato-skill` and description:
+## First task
 
-> An evidence-driven agent skill that fights AI slop, prevents overengineering and turns recurring mistakes into enforceable engineering guardrails.
+Start with the [Claude Code quick start](../README.md#quick-start-for-claude-code).
+Open your own project and review one existing diff:
 
-Attribution: **An open-source project by Rancang.** Primary tagline:
-**Write less. Verify more.** Use the [original mascot](../assets/slopmop.svg) and
-[brand guide](branding.md); keep jokes out of engineering requirements and results.
+```text
+/patchtato Review this diff for actionable correctness, authorization and
+regression problems. Do not edit files. Report evidence and unverified behavior.
+```
 
-Suggested topics: `agent-skills`, `agentic-engineering`, `software-engineering`,
-`code-quality`, `developer-tools`, `codex`, `claude-code`, `cursor`, `ai-agents`,
-`anti-slop`, `technical-debt`, `production-engineering`.
+Codex users can replace `/patchtato` with `$patchtato`. Useful feedback includes
+client/version, task, expected result, observed checks and unnecessary work.
+Use the [agent failure template](../.github/ISSUE_TEMPLATE/agent_failure.md).
 
-This set has 12 topics, all lowercase and below 50 characters.
-[GitHub's limits](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/classifying-your-repository-with-topics)
-are 20 topics and 50 characters per topic. Select relevant terms rather than
-adding unsupported-client or popularity claims.
+## Claims and proof
 
-## Submission opportunities to review
+- The skill is free under MIT; it requires the user's coding agent and project tools.
+- Local/public-clone checks pass 45 tooling tests. Hosted CI passes Python 3.11/3.14.
+- The behavior suite covers 15 scenarios and 29 completed combinations, including
+  two corrected initial failures. Trials used Codex agents and the Potato revision;
+  the Patchtato rename changed the core name/heading only.
+- This does not establish native Claude Code execution, universal reliability,
+  production certification or comparative improvement. [Detailed results](behavior-results.md).
+- The optional skills CLI installation was locally hook-blocked. Advertise the
+  verified manual route; do not claim a directory listing or successful CLI install.
 
-- [skills.sh](https://skills.sh/): investigate current GitHub discovery behavior;
-  do not imply a listing before it exists.
-- [awesome-copilot](https://github.com/github/awesome-copilot): read the current
-  contribution guidance and ensure the format fits before proposing an addition.
-- [awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills): inspect
-  current submission criteria; a link here is not acceptance or affiliation.
-- Hacker News Show HN: share a working repository and a concrete engineering
-  example; disclose authorship and evaluation limitations.
-- Relevant Reddit developer communities: first read each community's current
-  self-promotion rules. Prefer useful failure cases and feedback requests.
-- LinkedIn, Threads, and existing engineering communities: post one concise account
-  of the problem, actual evidence, and the feedback wanted.
+## Distribution routes checked
 
-Community rules and directory policies can change; check them at submission time.
-Do not automate unsolicited promotion, duplicate posts, or artificial engagement.
+| Route | Current requirement / action |
+| --- | --- |
+| [skills.sh FAQ](https://skills.sh/docs/faq) | Discovery is driven by real CLI installations and aggregated install telemetry. No manual listing or guaranteed ranking is claimed. Do not manufacture installs. |
+| [BehiSecc/awesome-claude-skills](https://github.com/BehiSecc/awesome-claude-skills#-contribution) | Accepts proposed resources by fork and PR. Submit one concise Development & Code Tools entry, disclose ownership and preview limits; acceptance belongs to the maintainer. |
+| [VoltAgent guidelines](https://github.com/VoltAgent/awesome-agent-skills/blob/main/CONTRIBUTING.md) | Requires established community usage and excludes brand-new skills. Defer until that requirement is met. |
+| [travisvn guidelines](https://github.com/travisvn/awesome-claude-skills/blob/main/CONTRIBUTING.md) | Requires basic social proof (10 stars) and rejects AI-assisted submissions. Do not submit this campaign there. |
+| [r/ClaudeCode rules](https://www.reddit.com/r/ClaudeCode/about/rules/) | Simple project sharing belongs in the current weekly showcase. Do not label the project Built with Claude Code: these trials and implementation used Codex. |
+| LinkedIn / X | Publish one distinct post per platform from the owner's account, with the banner and one trial/feedback call to action. |
 
-## Suggested launch copy
+Rules were reviewed on the preparation date; recheck immediately before submission.
+No paid promotion, mass messaging, artificial engagement or recurring automation
+is included. Record actual public post/PR URLs in a delivery report.
 
-**Show HN title:** Patchtato — a small evidence-driven skill for coding agents
+## X launch post
 
-**Post draft:**
+Meet Patchtato. Goofy potato. Serious engineering.
 
-Your agent writes slop. Slopmop has standards.
+A free MIT preview skill for Claude Code, Codex and other coding agents: scoped fixes, root-cause debugging, evidence over confidence.
 
-Slopmop is an open-source project by Rancang. We built it to help coding agents make scoped changes, verify
-actual behavior, and turn recurring mistakes into appropriate automated checks.
-It is one portable skill with selective references, offline package validation,
-and 15 reproducible evaluation cases. It scales the process to the task's risk.
+Try it: https://github.com/25ftt1014/patchtato-skill
 
-This is a preview. The repository separates tooling checks from agent behavior
-results and records what remains unverified. I would especially value reproducible
-cases where the instructions add unnecessary work or fail to prevent a bad fix.
+## LinkedIn launch post
 
-Add the actual repository URL and current evidence link after publication.
+A green build does not prove the user journey works.
 
-**Short social draft:**
+Introducing Patchtato, an open-source engineering skill by Rancang for Claude Code, Codex, Cursor and other coding agents.
 
-Slopmop. Write less. Verify more. An open-source project by Rancang. A small skill
-for scoped coding changes, root-cause debugging and practical guardrails. Preview
-with 15 evaluation cases; comparative effectiveness is still being tested.
-Feedback through reproducible failures is welcome. [Insert published URL.]
+It asks the agent to inspect existing code, make a scoped change, verify the behavior that could fail, and report what remains unverified.
 
-Alternative sign-off: **Stupid name. Serious engineering.** Use it on a separate
-post rather than stacking all supporting lines into one announcement.
+One example: search results arriving out of order. Reproduce the request race and verify that the latest query wins, instead of hiding it behind an arbitrary delay.
 
-## Maintenance roadmap
+The mascot is a goofy potato. The methodology is serious.
 
-1. Resolve naming and licence decisions, then verify hosted CI and fresh-checkout manual installation. Add client/version
-   discovery evidence instead of broadening claims from format alone.
-2. Run repeated matched baseline/Slopmop trials across risk levels. Publish all
-   raw artifacts, failures, environment details and missing measurements.
-3. Add licensed competitor conditions when execution is feasible. Treat code
-   correctness and security as gates; do not optimize only for smaller diffs.
-4. Revise instructions only for demonstrated failure classes. Track cost and
-   false positives; delete redundant rules and stale navigation guidance.
-5. Consider v1.0.0 only after meaningful behavioral evidence and reproducible
-   installation across the explicitly supported surfaces.
+The preview includes 45 tooling tests and a scoped Codex behavior suite covering 15 scenarios across 29 completed combinations. Two initial completions needed corrections; both findings are preserved. This does not establish native Claude Code behavior or comparative improvement.
+
+Free under MIT. No service or API key is required by the skill itself; bring your own coding agent.
+
+Try one bug fix or review, and share a concrete example where it helped, missed something, or added busywork:
+https://github.com/25ftt1014/patchtato-skill
+
+Write less. Verify more.
+
+#ClaudeCode #OpenSource #SoftwareEngineering
+
+## Reddit weekly showcase comment
+
+Sharing Patchtato, a free MIT engineering skill by Rancang for Claude Code and other Agent Skills-compatible coding agents. I maintain the project.
+
+The idea is simple: scoped changes, root-cause debugging, risk-appropriate checks, and an honest report of what actually ran. It is Markdown guidance, not an automatic enforcement tool.
+
+Example prompt after installing: `/patchtato Review this diff for actionable defects. Report the evidence and what remains unverified.`
+
+Repo and installation: https://github.com/25ftt1014/patchtato-skill
+
+The preview has 45 tooling tests and a scoped Codex behavior suite with 15 scenarios / 29 completed combinations. Two initial completions needed correction and remain documented. Native Claude Code behavior has not been independently verified; feedback on real tasks would help.
+
+If you try one bug fix or review, I would value a concrete failure or an example of unnecessary process. Stupid name. Serious engineering.
+
+## Directory entry
+
+- [Patchtato](https://github.com/25ftt1014/patchtato-skill) - Scoped engineering, root-cause debugging, verification, and practical guardrails.
+
+## Media and follow-through
+
+Use the [current goofy banner](../assets/patchtato-banner-v2.png). Suggested alt
+text: “A goofy potato with patched glasses and oversized blue sneakers demands
+Show me the tests. Patchtato: Write less. Verify more.”
+
+Success means real users trying a task and reporting an outcome. Track public
+issue feedback and voluntary client/version reports. GitHub views/clones, when
+available to the owner, are discovery signals rather than proof of active use.
+Do not claim installations, stars, acceptance or engagement that has not occurred.
+Wait for genuine feedback before a second wave; improve demonstrated failures
+rather than posting the same announcement repeatedly.

@@ -34,6 +34,29 @@ agent and whatever tools your project requires.
 
 ## Install
 
+### Quick start for Claude Code
+
+From your terminal, clone and review the skill, then copy its complete folder:
+
+```sh
+git clone https://github.com/25ftt1014/patchtato-skill.git
+cd patchtato-skill
+python -c "from pathlib import Path; import shutil; shutil.copytree('skills/patchtato', Path.home()/'.claude/skills/patchtato')"
+```
+
+The copy refuses an existing installation. Refresh skill discovery, open your
+own code project in Claude Code, and try:
+
+```text
+/patchtato Review this diff for actionable defects. Do not edit files.
+Report the evidence and what remains unverified.
+```
+
+Try one task and [share a useful failure or unnecessary work](https://github.com/25ftt1014/patchtato-skill/issues/new?template=agent_failure.md).
+The skill itself needs no API key; your coding agent has its own requirements.
+
+### Other clients and installation details
+
 Review [skills/patchtato/SKILL.md](skills/patchtato/SKILL.md) first. Copy the **whole
 `skills/patchtato` folder**, including references and LICENSE, into one client
 discovery directory. Python is optional if you copy the folder manually.
