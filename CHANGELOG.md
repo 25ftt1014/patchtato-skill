@@ -1,13 +1,16 @@
 # Changelog
 
-## 0.1.0-preview.3 — unreleased
+## 0.1.0-preview.3 — 2026-11-27
 
 - Adopted the owner-approved Patchtato name, `patchtato` skill identifier and
   `25ftt1014/patchtato-skill` public target. MIT and copyright 2026 Rancang and
   contributors were explicitly approved. Archived the complete evaluated Potato
   revision; core name/heading changes only, references and prior evidence intact.
+- Published the public repository. Fresh public clone and manual installation
+  pass; GitHub Actions passes Python 3.11/3.14. The optional CLI installation
+  attempt was blocked by a local Trail hook and remains unverified.
 - Prepared the selected public target `25ftt1014/potato-skill`, usage and installation
-  guidance, and a transparent behavioral test record. Publication remains pending.
+  guidance, and a transparent behavioral test record before the final Patchtato rename.
 - Completed Codex resumption: all 15 scenarios have passing final candidates across
   29 case/session combinations. Preserved two initial review failures, their
   corrections and earlier interrupted trials; no flawless or comparative claim.

@@ -20,7 +20,8 @@ smoke trial below is historical; it is not the current consistency study.
 | Historical baseline agent, legacy rounding case | Required test passed after reproducing the failure | One fresh agent task without the pre-branding skill. |
 | Historical treatment agent, same case | Required test passed after reproducing the failure | Evaluated pre-branding revision, not the current branded metadata. |
 | Archive and manual copy | Extracted package validation passed; installed files were byte-identical, references resolved, and an existing destination was refused | Filesystem installation only; client activation remains untested. |
-| Hosted CI | Pending | Public repository requested; no GitHub run exists yet. |
+| Hosted CI | Python 3.11 and 3.14 jobs passed | [Observed run](https://github.com/25ftt1014/patchtato-skill/actions/runs/46018663388); tooling checks, not agent efficacy. |
+| Public clone and manual installation | Passed | Fresh unauthenticated clone, 45 tests, complete byte-identical copy and overwrite refusal. [Verification](publication-verification.md). |
 | Multi-client discovery/runtime | Pending | Vendor-documented paths are not a test of this package in each client. |
 
 The trial artifacts and reviewer record are in

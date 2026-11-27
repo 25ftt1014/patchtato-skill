@@ -130,9 +130,10 @@ Passing final candidates and original findings are both retained. Earlier
 quota-interrupted records remain separate. This is preview evidence, not proof
 of perfection, comparative uplift or universal consistency.
 
-The native Codex CLI recognized Patchtato, but managed policy blocked local commands.
+The native Codex CLI recognized the former Potato revision, but managed policy blocked local commands.
 Available Codex agents performed the behavioral trials. Native editing, other-client
-execution, hosted CI and public installation remain pending checks.
+execution remain pending checks. Hosted CI passes Python 3.11 and 3.14; a fresh
+public clone and manual skill installation pass. [Publication verification](docs/publication-verification.md).
 
 ## Develop and contribute
 

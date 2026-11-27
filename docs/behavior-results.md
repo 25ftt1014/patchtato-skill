@@ -13,7 +13,7 @@ universally consistent across models, clients and production systems.
   fixtures stay in the writable checkout without disabling assertions.
 - [Filesystem installation checks](installation-check.md) cover complete copies,
   references/licence, overwrite refusal and updates. Public-URL installation and
-  hosted CI remain pending publication.
+  hosted CI are now verified; optional CLI installation was blocked by a local hook.
 - The [native Codex CLI probe](../evals/results/native-codex-2026-11-27/README.md)
   recognized Potato but managed policy blocked local commands. It is not native
   editing success. Available Codex agents performed the behavioral runs below.
@@ -60,8 +60,8 @@ The UI subject exercised Chromium keyboard/narrow layout/accessibility semantics
 screen-reader audio was not tested. Parent React/jsdom is not visual evidence,
 and the second parent browser attempt hit a shared-profile lock. No payment
 provider, production database, mobile device or physical hardware was involved.
-Native Codex editing, other-client execution, hosted CI and fresh public
-installation remain separate pending checks.
+Native Codex editing and other-client execution remain pending. Hosted CI and
+fresh public manual installation pass. [Publication verification](publication-verification.md).
 
 The Claude Code alternative was rejected before execution by automatic approval
 review. The user chose Codex; no Claude test was authorized or run.

@@ -1,4 +1,8 @@
-# Local installation checks
+# Historical Potato installation checks
+
+The report below preserves the pre-rename Potato audit. Current Patchtato
+installation from a fresh public clone, hosted CI and the optional CLI limit
+are recorded in [publication verification](publication-verification.md).
 
 Checked 27 November 2026 on Windows 11 with Python 3.14.6. This report separates
 filesystem installation and distribution checks from native client discovery,

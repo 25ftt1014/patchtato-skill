@@ -3,8 +3,8 @@
 Prepared **Patchtato 0.1.0-preview.3** by Rancang for the selected public target
 `25ftt1014/patchtato-skill`. Owner, repository name and public visibility are selected.
 The owner explicitly approved MIT and copyright **2026 Rancang and contributors**
-on 27 November 2026. Repository creation, upload and hosted checks are in progress;
-completion is recorded only after verification.
+on 27 November 2026. The public repository is created and populated; hosted CI,
+a fresh public clone and manual installation pass. [Observed checks](publication-verification.md).
 
 ## Package and installation
 
@@ -28,7 +28,8 @@ python -c "from pathlib import Path; import shutil; shutil.copytree('skills/patc
 This refuses an existing destination. Refresh/restart discovery and invoke
 `$patchtato` in the agent's chat. [Usage](usage.md) covers examples for all modes;
 [compatibility](compatibility.md) covers client paths, updates and uninstall.
-Public-URL and package-manager installation remain pending publication.
+Manual installation from the public URL passes; optional CLI installation was
+blocked by a local Trail hook and remains unverified.
 
 ## How it works
 
@@ -73,9 +74,9 @@ remains separate. There is no matched current baseline or competitor run.
 
 This is a tested preview, not proof of flawless behavior or universal consistency.
 Fresh sessions handled multiple cases; exact model snapshots, sampling and token
-measurements were unavailable. Native Codex recognized Patchtato but managed policy
+measurements were unavailable. Native Codex recognized the former Potato revision but managed policy
 blocked editing commands. Other-client execution, screen-reader audio, production
-integrations, hosted CI and fresh public installation remain unverified.
+integrations remain unverified. Hosted CI and fresh public manual installation pass.
 Secret scanning is heuristic; authored parser/schema subsets are intentionally
 limited. No security certification or comparative efficacy is claimed.
 

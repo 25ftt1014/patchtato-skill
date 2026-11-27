@@ -1,23 +1,23 @@
 # Public repository preparation
 
 The user requested help publishing after testing and selected **25ftt1014/patchtato-skill**.
-This supersedes the earlier self-publication plan. No GitHub repository, remote
-push or release has been created in this task.
+The public repository has been created and the reviewed package uploaded.
+[Observed public checks](publication-verification.md) record CI and installation.
 
 ## Prepared decision
 
 | Item | Value | Status |
 | --- | --- | --- |
 | Owner | `25ftt1014` | Selected by the user; connected account verified read-only. |
-| Repository | `patchtato-skill` | Selected by the user; connector lookup returned not found. |
+| Repository | `patchtato-skill` | Created under the selected owner and populated. |
 | Visibility | Public | Explicitly requested. |
 | Public-facing skill | Patchtato / `patchtato` | Canonical package `skills/patchtato/`. |
 | Licence | MIT | Explicitly approved by the owner on 27 November 2026. |
 | Copyright | 2026 Rancang and contributors | Explicitly approved by the owner on 27 November 2026. |
-| Candidate version | `0.1.0-preview.3` | Unreleased preview, not stable or production-proven. |
-| Tooling | 45 passing tests and offline validation | Local results; hosted CI pending. |
+| Candidate version | `0.1.0-preview.3` | Preview, not stable or production-proven; release status is on GitHub. |
+| Tooling | 45 passing tests and offline validation | Fresh public clone and hosted Python 3.11/3.14 jobs pass. |
 | Behavior | All 15 scenarios have passing final candidates across 29 completed case/session combinations | Two initial failures needed correction; seven scenarios have three completed attempts. |
-| Public install | Fresh public clone and optional package-manager command | Pending publication and actual execution. |
+| Public install | Fresh public clone and manual copy pass | Optional CLI install blocked by a local Trail hook; not verified. |
 
 The owner approved `patchtato-skill`, MIT and the copyright holder on
 27 November 2026. The original approval requirement is satisfied; public

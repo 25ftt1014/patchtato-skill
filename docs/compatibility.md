@@ -55,15 +55,15 @@ is manual instruction loading, not a claim of native support.
 ## Package managers after publication
 
 The [Vercel skills CLI](https://github.com/vercel-labs/skills) documents GitHub
-installation and `--skill` / `-a` selection. Once this repository is public, a
-prospective command is:
+installation and `--skill` / `-a` selection. The documented optional command is:
 
 ```sh
 npx skills add 25ftt1014/patchtato-skill --skill patchtato -a codex
 ```
 
-This exact repository command is
-**pending publication and execution**, not a verified registry entry. The CLI
+This exact repository command is **not end-to-end verified**: a local Trail hook
+blocked the installation attempt before execution. Manual installation from the
+public clone passed. No verified registry entry is claimed. The CLI
 currently documents Node.js 22.20+; inspect the selected package/version first.
 Running `npx` downloads and executes a third-party tool, unlike manual copying.
 
