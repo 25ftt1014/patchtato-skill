@@ -2,13 +2,16 @@
 
 ## README banner
 
-The [Patchtato banner](../assets/patchtato-banner.png) uses the project's blue and
-ivory technical style, the primary tagline, and an Inspect / Build / Verify / Learn
-diagram. It names Claude Code, Codex, Cursor, Gemini CLI and GitHub Copilot.
-It was generated with the built-in image-generation tool from the
-[saved prompt](../assets/patchtato-banner-prompt.txt), using the owner's example
-as a style reference. It contains no rankings, certifications or third-party logos.
-This PNG is separate from the original hand-authored SVG mascot described below.
+The [current Patchtato banner](../assets/patchtato-banner-v2.png) uses a goofy potato
+mascot, crooked patched glasses, oversized blue sneakers and a checked clipboard.
+Its speech bubble says “Show me the tests.” The primary tagline and coding-agent
+names remain readable, alongside “Stupid name. Serious engineering.”
+It was redesigned with the built-in image-generation tool from the
+[saved version 2 prompt](../assets/patchtato-banner-v2-prompt.txt), using the earlier
+banner as its reference. It contains no rankings, certifications or third-party logos.
+The [earlier technical banner](../assets/patchtato-banner.png) and its
+[prompt](../assets/patchtato-banner-prompt.txt) remain available.
+Both PNGs are separate from the original hand-authored SVG mascot described below.
 
 The public candidate is **Patchtato**, an open-source skill by Rancang in `25ftt1014/patchtato-skill`, with identifier `patchtato` and canonical directory `skills/patchtato/`. The project was prototyped under **Slopmop**; the original artwork and earlier wording below retain that provenance. The public README leads with Patchtato. Keep engineering documentation direct, factual, and professional.
 

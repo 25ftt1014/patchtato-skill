@@ -1,6 +1,6 @@
 # Patchtato
 
-![Patchtato — Write less. Verify more. Engineering with evidence for Claude Code, Codex, Cursor, Gemini CLI and GitHub Copilot.](assets/patchtato-banner.png)
+![Patchtato — Write less. Verify more. A goofy potato with patched glasses demands: Show me the tests.](assets/patchtato-banner-v2.png)
 
 **Write less. Verify more.**
 
