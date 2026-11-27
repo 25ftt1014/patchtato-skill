@@ -2,9 +2,10 @@
 
 **Write less. Verify more.**
 
-An open-source engineering skill by Rancang. Patchtato helps a coding agent make
-scoped changes, investigate root causes, and report evidence instead of treating
-generated code as a finished delivery.
+An open-source engineering skill by Rancang for **Claude Code, Codex, Cursor,
+Gemini CLI, GitHub Copilot, and other coding agents that support Agent Skills**.
+Patchtato helps agents make scoped changes, investigate root causes, and report
+evidence instead of treating generated code as a finished delivery.
 
 <img src="assets/slopmop.svg" alt="Original mop mascot" width="96" height="96">
 
