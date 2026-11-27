@@ -4,6 +4,9 @@ Prepared 27 November 2026. The owner authorized sharing through GitHub and skill
 directories, Reddit/developer communities, LinkedIn and X. This file contains
 ready-to-use copy; a draft is not evidence of publication or acceptance.
 
+[Delivery status](launch-results.md): LinkedIn is published, the directory PR is
+submitted, and GitHub feedback is pinned. X and Reddit require signed-in accounts.
+
 ## Positioning
 
 Patchtato helps coding-agent users make scoped changes and ask for evidence of
@@ -29,6 +32,7 @@ regression problems. Do not edit files. Report evidence and unverified behavior.
 Codex users can replace `/patchtato` with `$patchtato`. Useful feedback includes
 client/version, task, expected result, observed checks and unnecessary work.
 Use the [agent failure template](../.github/ISSUE_TEMPLATE/agent_failure.md).
+Results and counterexamples can also go in the [pinned first-user thread](https://github.com/25ftt1014/patchtato-skill/issues/1).
 
 ## Claims and proof
 

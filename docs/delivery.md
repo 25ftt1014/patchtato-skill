@@ -84,4 +84,6 @@ With licence/copyright approval recorded, follow [publication.md](publication.md
 the selected target, review the staged package, publish without force-pushing,
 verify hosted CI, and test a fresh public clone and the exact installation route.
 Use a preview prerelease rather than v1.0.0. [Launch drafts](launch.md) are prepared
-material; no promotional submission has been posted or authorized.
+material; the owner subsequently authorized all launch channels. Observed posts,
+the directory submission and remaining login requirements are in
+[launch delivery](launch-results.md).

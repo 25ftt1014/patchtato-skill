@@ -52,7 +52,7 @@ own code project in Claude Code, and try:
 Report the evidence and what remains unverified.
 ```
 
-Try one task and [share a useful failure or unnecessary work](https://github.com/25ftt1014/patchtato-skill/issues/new?template=agent_failure.md).
+Try one task and [share your first result, a useful failure, or unnecessary work](https://github.com/25ftt1014/patchtato-skill/issues/1).
 The skill itself needs no API key; your coding agent has its own requirements.
 
 ### Other clients and installation details
